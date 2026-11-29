@@ -20,8 +20,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0475482000,-98.2581823000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(4)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "3-4"
 			},
@@ -44,10 +44,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "4-2",
+				"localTeamPosition": "(8)",
+				"localTeamWR": "4-3",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "2-4"
+				"visitingTeamWR": "2-5"
 			},
 			{
 				"matchId": "24b13926-9af2-4f46-88aa-5c3c3a3de544",
@@ -70,8 +70,8 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "1-5",
-				"visitingTeamPosition": "(6)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "f9d015b0-73de-4a2e-96ce-24c39edd4d4c",
@@ -116,7 +116,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3238790000,-99.1880815000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-5"
@@ -140,10 +140,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(15)",
+				"localTeamPosition": "(16)",
 				"localTeamWR": "0-7",
-				"visitingTeamPosition": "(2)",
-				"visitingTeamWR": "6-1"
+				"visitingTeamPosition": "(1)",
+				"visitingTeamWR": "7-1"
 			},
 			{
 				"matchId": "4604548e-e5b5-4230-9fe3-047835a0d521",
@@ -164,10 +164,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0000877154,-98.2036444553",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(8)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "4-3",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "6-2"
 			}
 		],
 		"id": "917d1b81-3cbc-42bd-baa9-cac0f062a491"
@@ -193,9 +193,9 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(8)",
+				"localTeamPosition": "(1)",
+				"localTeamWR": "7-1",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "4-3"
 			},
 			{
@@ -219,7 +219,7 @@
 				"url": "",
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-5",
-				"visitingTeamPosition": "(15)",
+				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "0-7"
 			},
 			{
@@ -241,10 +241,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "6-1"
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(2)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "f88fb6e2-a784-4aaa-b2b9-c07202a80895",
@@ -265,10 +265,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(16)",
-				"localTeamWR": "0-7",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "5-2"
+				"localTeamPosition": "(15)",
+				"localTeamWR": "0-8",
+				"visitingTeamPosition": "(4)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "153b5d0e-8fa6-42b9-8cdc-ddcf77353fef",
@@ -291,7 +291,7 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "4-4",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-2"
 			},
 			{
@@ -338,7 +338,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "2-4",
+				"localTeamWR": "2-5",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-5"
 			}
@@ -368,8 +368,8 @@
 				"url": "",
 				"localTeamPosition": "(11)",
 				"localTeamWR": "3-5",
-				"visitingTeamPosition": "(16)",
-				"visitingTeamWR": "0-7"
+				"visitingTeamPosition": "(15)",
+				"visitingTeamWR": "0-8"
 			},
 			{
 				"matchId": "1a447874-6bc5-462b-b080-29aa98d7b013",
@@ -390,10 +390,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0475482000,-98.2581823000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(6)",
-				"visitingTeamWR": "5-2"
+				"localTeamPosition": "(4)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "9492610d-7ef2-4666-87a6-3c2979b32474",
@@ -414,7 +414,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0000877154,-98.2036444553",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(8)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "4-3",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-5"
@@ -440,8 +440,8 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "1-5",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "84f486be-627d-4f2f-8872-fa0bc355c158",
@@ -462,9 +462,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3238790000,-99.1880815000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-2",
-				"visitingTeamPosition": "(15)",
+				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "0-7"
 			},
 			{
@@ -486,10 +486,34 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "4-2",
-				"visitingTeamPosition": "(2)",
-				"visitingTeamWR": "6-1"
+				"localTeamPosition": "(8)",
+				"localTeamWR": "4-3",
+				"visitingTeamPosition": "(1)",
+				"visitingTeamWR": "7-1"
+			},
+			{
+				"matchId": "159c49db-7dca-4478-a6ec-712dadda3d4f",
+				"matchNumber": 22,
+				"localTeam": "UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL",
+				"localTeamId": "70b10010-e532-46cc-9ab3-8343e52b9fca",
+				"visitingTeam": "UNIVERSIDAD MARISTA CD. DE MÉXICO",
+				"visitingTeamId": "a9eb6947-9e84-4d26-9f8c-14b3c9692e34",
+				"date": "16/10/2026 17:00",
+				"startTime": "16/10/2026 17:00",
+				"endTime": "16/10/2026 19:00",
+				"localTeamPoints": "78",
+				"visitingTeamPoints": "60",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 22 UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL vs UNIVERSIDAD MARISTA CAMPUS CIUDAD DE MÉXICO",
+				"started": 0,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(2)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(12)",
+				"visitingTeamWR": "2-5"
 			},
 			{
 				"matchId": "f68a3774-ff19-4a12-9d96-da70b677a318",
@@ -514,30 +538,6 @@
 				"localTeamWR": "4-4",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "3-4"
-			},
-			{
-				"matchId": "159c49db-7dca-4478-a6ec-712dadda3d4f",
-				"matchNumber": 22,
-				"localTeam": "UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL",
-				"localTeamId": "70b10010-e532-46cc-9ab3-8343e52b9fca",
-				"visitingTeam": "UNIVERSIDAD MARISTA CD. DE MÉXICO",
-				"visitingTeamId": "a9eb6947-9e84-4d26-9f8c-14b3c9692e34",
-				"date": "16/10/2026 17:00",
-				"startTime": "16/10/2026 17:00",
-				"endTime": "16/10/2026 19:00",
-				"localTeamPoints": "78",
-				"visitingTeamPoints": "60",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 22 UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL vs UNIVERSIDAD MARISTA CAMPUS CIUDAD DE MÉXICO",
-				"started": 0,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(1)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "2-4"
 			}
 		],
 		"id": "97532949-e830-4055-ba3f-dbb00ecf2220"
@@ -563,8 +563,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "6-1",
+				"localTeamPosition": "(1)",
+				"localTeamWR": "7-1",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-5"
 			},
@@ -587,8 +587,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(16)",
-				"localTeamWR": "0-7",
+				"localTeamPosition": "(15)",
+				"localTeamWR": "0-8",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "4-4"
 			},
@@ -611,9 +611,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(15)",
+				"localTeamPosition": "(16)",
 				"localTeamWR": "0-7",
-				"visitingTeamPosition": "(8)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "4-3"
 			},
 			{
@@ -635,10 +635,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "6-1"
+				"localTeamPosition": "(3)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(2)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "e98408fd-408c-4d1d-8f89-b99dd89fcdeb",
@@ -661,7 +661,7 @@
 				"url": "",
 				"localTeamPosition": "(10)",
 				"localTeamWR": "3-4",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-2"
 			},
 			{
@@ -683,8 +683,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(11)",
 				"visitingTeamWR": "3-5"
 			}
@@ -712,10 +712,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0475482000,-98.2581823000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "5-2"
+				"localTeamPosition": "(4)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "4d99e44c-4fa9-451c-a57a-2ce304f922ab",
@@ -739,7 +739,7 @@
 				"localTeamPosition": "(11)",
 				"localTeamWR": "3-5",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "2-4"
+				"visitingTeamWR": "2-5"
 			},
 			{
 				"matchId": "328144e6-82fe-4081-9a58-5810aefd6179",
@@ -784,9 +784,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3238790000,-99.1880815000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-2",
-				"visitingTeamPosition": "(8)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "4-3"
 			},
 			{
@@ -810,8 +810,8 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "4-4",
-				"visitingTeamPosition": "(6)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "dafeb0f8-bd77-4640-9aed-2e631fa37c77",
@@ -834,8 +834,8 @@
 				"url": "",
 				"localTeamPosition": "(10)",
 				"localTeamWR": "3-4",
-				"visitingTeamPosition": "(16)",
-				"visitingTeamWR": "0-7"
+				"visitingTeamPosition": "(15)",
+				"visitingTeamWR": "0-8"
 			},
 			{
 				"matchId": "784bcab2-c6b8-458c-8cbc-964e5a2716c6",
@@ -856,9 +856,9 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "4-2",
-				"visitingTeamPosition": "(15)",
+				"localTeamPosition": "(8)",
+				"localTeamWR": "4-3",
+				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "0-7"
 			}
 		],
@@ -885,10 +885,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "5-2"
+				"localTeamPosition": "(1)",
+				"localTeamWR": "7-1",
+				"visitingTeamPosition": "(4)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "48c128c4-25f8-426e-8abc-2b7e937baf09",
@@ -909,9 +909,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(16)",
-				"localTeamWR": "0-7",
-				"visitingTeamPosition": "(3)",
+				"localTeamPosition": "(15)",
+				"localTeamWR": "0-8",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-2"
 			},
 			{
@@ -935,8 +935,8 @@
 				"url": "",
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-5",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "6-1"
+				"visitingTeamPosition": "(2)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "ad1767de-bd52-4225-8e8a-57869f52e079",
@@ -957,10 +957,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0000877154,-98.2036444553",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(8)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "4-3",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "4-2"
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "4-3"
 			},
 			{
 				"matchId": "08d95f43-0893-4576-aa57-adeb4be5578f",
@@ -981,8 +981,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "3-4"
 			},
@@ -1005,7 +1005,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(15)",
+				"localTeamPosition": "(16)",
 				"localTeamWR": "0-7",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-5"
@@ -1030,7 +1030,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "2-4",
+				"localTeamWR": "2-5",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "4-4"
 			},
@@ -1053,8 +1053,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(11)",
 				"visitingTeamWR": "3-5"
 			}
@@ -1082,8 +1082,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0475482000,-98.2581823000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(4)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-5"
 			},
@@ -1106,10 +1106,34 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3238790000,-99.1880815000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-2",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "4-2"
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "4-3"
+			},
+			{
+				"matchId": "ccd249f6-bad9-4c88-8907-4726d083f931",
+				"matchNumber": 49,
+				"localTeam": "UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL",
+				"localTeamId": "70b10010-e532-46cc-9ab3-8343e52b9fca",
+				"visitingTeam": "IPN",
+				"visitingTeamId": "5587d3cc-e3e0-4e30-b3cf-923140c0349f",
+				"date": "13/11/2026 17:00",
+				"startTime": "13/11/2026 17:00",
+				"endTime": "13/11/2026 19:00",
+				"localTeamPoints": "76",
+				"visitingTeamPoints": "43",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 49 UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL vs INSTITUTO POLITÉCNICO NACIONAL",
+				"started": 0,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(2)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(16)",
+				"visitingTeamWR": "0-7"
 			},
 			{
 				"matchId": "396628ac-44d9-4f6b-9ee8-f6c3adb49742",
@@ -1132,32 +1156,8 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "4-4",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "5-2"
-			},
-			{
-				"matchId": "ccd249f6-bad9-4c88-8907-4726d083f931",
-				"matchNumber": 49,
-				"localTeam": "UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL",
-				"localTeamId": "70b10010-e532-46cc-9ab3-8343e52b9fca",
-				"visitingTeam": "IPN",
-				"visitingTeamId": "5587d3cc-e3e0-4e30-b3cf-923140c0349f",
-				"date": "13/11/2026 17:00",
-				"startTime": "13/11/2026 17:00",
-				"endTime": "13/11/2026 19:00",
-				"localTeamPoints": "76",
-				"visitingTeamPoints": "43",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 49 UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL vs INSTITUTO POLITÉCNICO NACIONAL",
-				"started": 0,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(1)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(15)",
-				"visitingTeamWR": "0-7"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "279ebde4-ab19-43ad-b766-5595af447738",
@@ -1180,8 +1180,8 @@
 				"url": "",
 				"localTeamPosition": "(11)",
 				"localTeamWR": "3-5",
-				"visitingTeamPosition": "(2)",
-				"visitingTeamWR": "6-1"
+				"visitingTeamPosition": "(1)",
+				"visitingTeamWR": "7-1"
 			}
 		],
 		"id": "30c472ff-eb28-4a89-a2b7-4a0849b06243"
@@ -1207,8 +1207,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "6-1",
+				"localTeamPosition": "(1)",
+				"localTeamWR": "7-1",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "4-4"
 			},
@@ -1255,10 +1255,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0000877154,-98.2036444553",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(8)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "4-3",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "6-1"
+				"visitingTeamPosition": "(2)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "9b8b0579-05ba-4715-9dcd-481fec4aefdb",
@@ -1279,9 +1279,9 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(3)",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-2"
 			},
 			{
@@ -1303,10 +1303,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(15)",
+				"localTeamPosition": "(16)",
 				"localTeamWR": "0-7",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(4)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "eba11aba-c86a-47d3-97c8-875b7c09d76b",
@@ -1327,8 +1327,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "3-4"
 			},
@@ -1351,8 +1351,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "4-2",
+				"localTeamPosition": "(8)",
+				"localTeamWR": "4-3",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-5"
 			},
@@ -1376,9 +1376,9 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "2-4",
-				"visitingTeamPosition": "(16)",
-				"visitingTeamWR": "0-7"
+				"localTeamWR": "2-5",
+				"visitingTeamPosition": "(15)",
+				"visitingTeamWR": "0-8"
 			}
 		],
 		"id": "f710694d-28e9-4278-9a0c-6e1d5218ea7b"
@@ -1404,10 +1404,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(1)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(16)",
-				"visitingTeamWR": "0-7"
+				"localTeamPosition": "(2)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(15)",
+				"visitingTeamWR": "0-8"
 			},
 			{
 				"matchId": "d10df2e3-a969-4c6d-a98c-c246c53a5c69",
@@ -1430,7 +1430,7 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "1-5",
-				"visitingTeamPosition": "(8)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "4-3"
 			},
 			{
@@ -1441,21 +1441,21 @@
 				"visitingTeam": "UVM CENTRO",
 				"visitingTeamId": "de878c08-511e-40f2-ad0d-682319a7eb1e",
 				"date": "27/11/2026 14:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
+				"startTime": "27/11/2026 14:00",
+				"endTime": "27/11/2026 16:00",
+				"localTeamPoints": "41",
+				"visitingTeamPoints": "62",
+				"period": "CUARTO 4",
 				"name": "PARTIDO 61 UNIVERSIDAD IBEROAMERICANA CIUDAD DE MÉXICO vs UNIVERSIDAD DEL VALLE DE MÉXICO CAMPUS CENTRO",
-				"started": 1,
+				"started": 0,
 				"location": "CANCHA DE BÁSQUETBOL IBERO",
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(16)",
-				"localTeamWR": "0-7",
-				"visitingTeamPosition": "(6)",
-				"visitingTeamWR": "5-2"
+				"localTeamPosition": "(15)",
+				"localTeamWR": "0-8",
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "042e41e0-68a7-4230-9dce-ac299eb2ef1b",
@@ -1465,21 +1465,21 @@
 				"visitingTeam": "UNIVERSIDAD AMERICANA DE PUEBLA",
 				"visitingTeamId": "8fcfcbfc-8f75-49da-b53f-3c81941ab11f",
 				"date": "27/11/2026 18:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
+				"startTime": "27/11/2026 18:00",
+				"endTime": "27/11/2026 20:00",
+				"localTeamPoints": "68",
+				"visitingTeamPoints": "67",
+				"period": "CUARTO 4",
 				"name": "PARTIDO 62 UNIVERSIDAD AUTÓNOMA DE GUERRERO vs UNIVERSIDAD AMERICANA DE PUEBLA",
-				"started": 1,
+				"started": 0,
 				"location": "GIMNASIO SAUL JIMENEZ SILVERIO",
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "4-2"
+				"localTeamPosition": "(3)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "4-3"
 			},
 			{
 				"matchId": "fbe80db5-e374-49b7-8996-09b1d5579e58",
@@ -1489,21 +1489,21 @@
 				"visitingTeam": "ANÁHUAC PUEBLA",
 				"visitingTeamId": "2ebca76f-34d6-4259-a105-121d94423f9f",
 				"date": "28/11/2026 12:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
+				"startTime": "28/11/2026 12:00",
+				"endTime": "28/11/2026 14:00",
+				"localTeamPoints": "59",
+				"visitingTeamPoints": "65",
+				"period": "CUARTO 4",
 				"name": "PARTIDO 63 UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL vs UNIVERSIDAD ANÁHUAC CAMPUS PUEBLA",
-				"started": 1,
+				"started": 0,
 				"location": "-",
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(1)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(2)",
-				"visitingTeamWR": "6-1"
+				"localTeamPosition": "(2)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(1)",
+				"visitingTeamWR": "7-1"
 			},
 			{
 				"matchId": "7936dd87-b578-4c0a-969c-488123f52c1f",
@@ -1513,21 +1513,21 @@
 				"visitingTeam": "UMAD",
 				"visitingTeamId": "1f163482-301a-4d11-92a1-0ec7243effa9",
 				"date": "28/11/2026 14:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
+				"startTime": "28/11/2026 14:00",
+				"endTime": "28/11/2026 16:00",
+				"localTeamPoints": "40",
+				"visitingTeamPoints": "65",
+				"period": "CUARTO 4",
 				"name": "PARTIDO 30 UNIVERSIDAD MARISTA CAMPUS CIUDAD DE MÉXICO vs UNIVERSIDAD MADERO",
-				"started": 1,
+				"started": 0,
 				"location": "DEPORTIVO MOCTEZUMA",
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "2-4",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "5-2"
+				"localTeamWR": "2-5",
+				"visitingTeamPosition": "(4)",
+				"visitingTeamWR": "6-2"
 			}
 		],
 		"id": "e15f46c2-8846-45b7-9b24-c10f21722fe8"
@@ -1541,7 +1541,7 @@
 				"localTeamId": "55eaae49-77a1-4c03-a877-2e5df1aa4947",
 				"visitingTeam": "UNIVERSIDAD MARISTA CD. DE MÉXICO",
 				"visitingTeamId": "a9eb6947-9e84-4d26-9f8c-14b3c9692e34",
-				"date": "01/12/2026 16:00",
+				"date": "06/12/2026 17:00",
 				"startTime": "-",
 				"endTime": "-",
 				"localTeamPoints": "-",
@@ -1556,7 +1556,7 @@
 				"localTeamPosition": "(10)",
 				"localTeamWR": "3-4",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "2-4"
+				"visitingTeamWR": "2-5"
 			},
 			{
 				"matchId": "3735d8b7-f272-4e82-a678-444faeb03477",
@@ -1579,8 +1579,8 @@
 				"url": "",
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-5",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "4-2"
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "4-3"
 			}
 		],
 		"id": "43e6fdff-a854-4e2e-97c1-b96f236d2900"
@@ -1606,34 +1606,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0475482000,-98.2581823000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(8)",
+				"localTeamPosition": "(4)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "4-3"
-			},
-			{
-				"matchId": "1aac4519-2ec1-49b4-a277-cc630881fed2",
-				"matchNumber": 66,
-				"localTeam": "IBERO CDMX",
-				"localTeamId": "beab0868-cfcd-4cd7-8265-20b7c2aef628",
-				"visitingTeam": "UAGRO",
-				"visitingTeamId": "0c9af7ea-3eba-4774-afbd-41c7c9c0e91c",
-				"date": "05/02/2027 14:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 66 UNIVERSIDAD IBEROAMERICANA CIUDAD DE MÉXICO vs UNIVERSIDAD AUTÓNOMA DE GUERRERO",
-				"started": 1,
-				"location": "CANCHA DE BÁSQUETBOL IBERO",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(16)",
-				"localTeamWR": "0-7",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "5-2"
 			},
 			{
 				"matchId": "35e79f64-3dcb-462d-abd7-ab9cf0228d78",
@@ -1654,10 +1630,34 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3238790000,-99.1880815000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-5"
+			},
+			{
+				"matchId": "1aac4519-2ec1-49b4-a277-cc630881fed2",
+				"matchNumber": 66,
+				"localTeam": "IBERO CDMX",
+				"localTeamId": "beab0868-cfcd-4cd7-8265-20b7c2aef628",
+				"visitingTeam": "UAGRO",
+				"visitingTeamId": "0c9af7ea-3eba-4774-afbd-41c7c9c0e91c",
+				"date": "05/02/2027 14:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 66 UNIVERSIDAD IBEROAMERICANA CIUDAD DE MÉXICO vs UNIVERSIDAD AUTÓNOMA DE GUERRERO",
+				"started": 1,
+				"location": "CANCHA DE BÁSQUETBOL IBERO",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(15)",
+				"localTeamWR": "0-8",
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "2c559244-6da6-4dab-8ded-fd14072c00ad",
@@ -1678,10 +1678,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(1)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "4-2"
+				"localTeamPosition": "(2)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "4-3"
 			},
 			{
 				"matchId": "13bbc6c4-07b5-43d0-8e02-310b6d25ea8f",
@@ -1704,8 +1704,8 @@
 				"url": "",
 				"localTeamPosition": "(10)",
 				"localTeamWR": "3-4",
-				"visitingTeamPosition": "(2)",
-				"visitingTeamWR": "6-1"
+				"visitingTeamPosition": "(1)",
+				"visitingTeamWR": "7-1"
 			}
 		],
 		"id": "24d28a38-0781-4b5c-a17c-68201ac0585f"
@@ -1731,10 +1731,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(16)",
-				"visitingTeamWR": "0-7"
+				"localTeamPosition": "(1)",
+				"localTeamWR": "7-1",
+				"visitingTeamPosition": "(15)",
+				"visitingTeamWR": "0-8"
 			},
 			{
 				"matchId": "b6ace16b-0c62-481f-ad89-524a4ca5b7e6",
@@ -1781,8 +1781,8 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "1-5",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "6-1"
+				"visitingTeamPosition": "(2)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "b8722c62-7758-4a41-a408-15ebc73cf4ba",
@@ -1803,34 +1803,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(6)",
-				"visitingTeamWR": "5-2"
-			},
-			{
-				"matchId": "1ed1de2d-ed1c-4c29-b9e4-821b3423f3cc",
-				"matchNumber": 74,
-				"localTeam": "UNIVERSIDAD AMERICANA DE PUEBLA",
-				"localTeamId": "8fcfcbfc-8f75-49da-b53f-3c81941ab11f",
-				"visitingTeam": "UMAD",
-				"visitingTeamId": "1f163482-301a-4d11-92a1-0ec7243effa9",
-				"date": "13/02/2027 17:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 74 UNIVERSIDAD AMERICANA DE PUEBLA vs UNIVERSIDAD MADERO",
-				"started": 1,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "4-2",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "a374c7e7-fee1-4b0a-b637-8b6c78d1499c",
@@ -1852,8 +1828,32 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "2-4",
-				"visitingTeamPosition": "(3)",
+				"localTeamWR": "2-5",
+				"visitingTeamPosition": "(6)",
+				"visitingTeamWR": "6-2"
+			},
+			{
+				"matchId": "1ed1de2d-ed1c-4c29-b9e4-821b3423f3cc",
+				"matchNumber": 74,
+				"localTeam": "UNIVERSIDAD AMERICANA DE PUEBLA",
+				"localTeamId": "8fcfcbfc-8f75-49da-b53f-3c81941ab11f",
+				"visitingTeam": "UMAD",
+				"visitingTeamId": "1f163482-301a-4d11-92a1-0ec7243effa9",
+				"date": "13/02/2027 17:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 74 UNIVERSIDAD AMERICANA DE PUEBLA vs UNIVERSIDAD MADERO",
+				"started": 1,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(8)",
+				"localTeamWR": "4-3",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "6-2"
 			}
 		],
@@ -1882,8 +1882,8 @@
 				"url": "",
 				"localTeamPosition": "(11)",
 				"localTeamWR": "3-5",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "4-2"
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "4-3"
 			},
 			{
 				"matchId": "e31a9b39-6f7d-4d68-b685-adc8efa853cd",
@@ -1904,8 +1904,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0475482000,-98.2581823000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(4)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-5"
 			},
@@ -1928,34 +1928,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(2)",
-				"visitingTeamWR": "6-1"
-			},
-			{
-				"matchId": "219c8d64-6152-41bc-91b7-12b2ae05b7ee",
-				"matchNumber": 80,
-				"localTeam": "UNAM",
-				"localTeamId": "76b0af03-5833-447e-a2f4-2271f7256c7e",
-				"visitingTeam": "UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL",
-				"visitingTeamId": "70b10010-e532-46cc-9ab3-8343e52b9fca",
-				"date": "19/02/2027 14:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 80 UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO vs UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL",
-				"started": 1,
-				"location": "GIMNASIO FRONTON CERRADO",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.3238790000,-99.1880815000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(5)",
 				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "6-1"
+				"visitingTeamWR": "7-1"
 			},
 			{
 				"matchId": "7c8025dc-6e96-4658-99e3-defcccff9b0c",
@@ -1976,10 +1952,34 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(16)",
-				"localTeamWR": "0-7",
+				"localTeamPosition": "(15)",
+				"localTeamWR": "0-8",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-5"
+			},
+			{
+				"matchId": "219c8d64-6152-41bc-91b7-12b2ae05b7ee",
+				"matchNumber": 80,
+				"localTeam": "UNAM",
+				"localTeamId": "76b0af03-5833-447e-a2f4-2271f7256c7e",
+				"visitingTeam": "UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL",
+				"visitingTeamId": "70b10010-e532-46cc-9ab3-8343e52b9fca",
+				"date": "19/02/2027 14:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 80 UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO vs UNIVERSIDAD LA SALLE NEZAHUALCÓYOTL",
+				"started": 1,
+				"location": "GIMNASIO FRONTON CERRADO",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.3238790000,-99.1880815000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(6)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(2)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "a44618d5-8dbe-4738-9198-f693d3ac37ec",
@@ -2002,7 +2002,7 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "4-4",
-				"visitingTeamPosition": "(8)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "4-3"
 			},
 			{
@@ -2026,7 +2026,7 @@
 				"url": "",
 				"localTeamPosition": "(10)",
 				"localTeamWR": "3-4",
-				"visitingTeamPosition": "(15)",
+				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "0-7"
 			},
 			{
@@ -2049,9 +2049,9 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "2-4",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "5-2"
+				"localTeamWR": "2-5",
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "6-2"
 			}
 		],
 		"id": "e5ff28e6-a4ed-401e-81c3-1deb3aba1a8c"
@@ -2077,10 +2077,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "2-4"
+				"visitingTeamWR": "2-5"
 			},
 			{
 				"matchId": "92b547d4-386d-4348-a54b-5edc309d8c15",
@@ -2101,10 +2101,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "6-1",
+				"localTeamPosition": "(1)",
+				"localTeamWR": "7-1",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "2-4"
+				"visitingTeamWR": "2-5"
 			},
 			{
 				"matchId": "41c12edf-20a7-4825-b922-2ba1d0c20a1b",
@@ -2127,8 +2127,8 @@
 				"url": "",
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-5",
-				"visitingTeamPosition": "(6)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "fca20418-8a67-4fe7-8da9-98095646088b",
@@ -2149,7 +2149,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0000877154,-98.2036444553",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(8)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "4-3",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "3-4"
@@ -2197,10 +2197,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(15)",
+				"localTeamPosition": "(16)",
 				"localTeamWR": "0-7",
-				"visitingTeamPosition": "(16)",
-				"visitingTeamWR": "0-7"
+				"visitingTeamPosition": "(15)",
+				"visitingTeamWR": "0-8"
 			},
 			{
 				"matchId": "bb3b991c-0bf1-4a96-b60e-1b971d429aa3",
@@ -2221,10 +2221,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(1)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "5-2"
+				"localTeamPosition": "(2)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(4)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "ce6ac721-d1c3-41b6-ac6b-164aa1f7514d",
@@ -2245,9 +2245,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(3)",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-2"
 			},
 			{
@@ -2269,8 +2269,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "4-2",
+				"localTeamPosition": "(8)",
+				"localTeamWR": "4-3",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "4-4"
 			}
@@ -2324,7 +2324,7 @@
 				"url": "",
 				"localTeamPosition": "(11)",
 				"localTeamWR": "3-5",
-				"visitingTeamPosition": "(15)",
+				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "0-7"
 			},
 			{
@@ -2346,34 +2346,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(15)",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "0-7"
-			},
-			{
-				"matchId": "a555880e-5f10-4c94-ad3c-989fb7396f7c",
-				"matchNumber": 96,
-				"localTeam": "IBERO CDMX",
-				"localTeamId": "beab0868-cfcd-4cd7-8265-20b7c2aef628",
-				"visitingTeam": "BUAP",
-				"visitingTeamId": "4b95f88b-ec91-40d7-b2d0-08c9485b3183",
-				"date": "05/03/2027 14:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 96 UNIVERSIDAD IBEROAMERICANA CIUDAD DE MÉXICO vs BENEMERITA UNIVERSIDAD AUTÓNOMA DE PUEBLA",
-				"started": 1,
-				"location": "CANCHA DE BÁSQUETBOL IBERO",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(16)",
-				"localTeamWR": "0-7",
-				"visitingTeamPosition": "(8)",
-				"visitingTeamWR": "4-3"
 			},
 			{
 				"matchId": "b176e985-0de7-46e8-b16a-4ab0e5ed47f2",
@@ -2394,10 +2370,34 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3238790000,-99.1880815000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-2",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(4)",
+				"visitingTeamWR": "6-2"
+			},
+			{
+				"matchId": "a555880e-5f10-4c94-ad3c-989fb7396f7c",
+				"matchNumber": 96,
+				"localTeam": "IBERO CDMX",
+				"localTeamId": "beab0868-cfcd-4cd7-8265-20b7c2aef628",
+				"visitingTeam": "BUAP",
+				"visitingTeamId": "4b95f88b-ec91-40d7-b2d0-08c9485b3183",
+				"date": "05/03/2027 14:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 96 UNIVERSIDAD IBEROAMERICANA CIUDAD DE MÉXICO vs BENEMERITA UNIVERSIDAD AUTÓNOMA DE PUEBLA",
+				"started": 1,
+				"location": "CANCHA DE BÁSQUETBOL IBERO",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(15)",
+				"localTeamWR": "0-8",
+				"visitingTeamPosition": "(7)",
+				"visitingTeamWR": "4-3"
 			},
 			{
 				"matchId": "e6891532-8b36-415b-b3e7-a82f2da7c25a",
@@ -2442,10 +2442,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(2)",
-				"visitingTeamWR": "6-1"
+				"localTeamPosition": "(3)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(1)",
+				"visitingTeamWR": "7-1"
 			},
 			{
 				"matchId": "619c7601-1131-4ffa-8ee7-7aaae6a40f90",
@@ -2468,8 +2468,8 @@
 				"url": "",
 				"localTeamPosition": "(11)",
 				"localTeamWR": "3-5",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "6-1"
+				"visitingTeamPosition": "(2)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "0838dd51-a995-4ac6-8410-496a0c3d7acf",
@@ -2492,8 +2492,8 @@
 				"url": "",
 				"localTeamPosition": "(10)",
 				"localTeamWR": "3-4",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "4-2"
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "4-3"
 			},
 			{
 				"matchId": "8464ed65-41fa-4936-9833-ab85ec19e48d",
@@ -2515,7 +2515,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "2-4",
+				"localTeamWR": "2-5",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-5"
 			}
@@ -2543,8 +2543,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0475482000,-98.2581823000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(4)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(11)",
 				"visitingTeamWR": "3-5"
 			},
@@ -2567,9 +2567,9 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "6-1",
-				"visitingTeamPosition": "(3)",
+				"localTeamPosition": "(1)",
+				"localTeamWR": "7-1",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-2"
 			},
 			{
@@ -2591,10 +2591,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0000877154,-98.2036444553",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(8)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "4-3",
-				"visitingTeamPosition": "(6)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "d77e4d5d-3ac9-406d-85c8-c672276769bf",
@@ -2639,10 +2639,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(15)",
+				"localTeamPosition": "(16)",
 				"localTeamWR": "0-7",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "2-4"
+				"visitingTeamWR": "2-5"
 			},
 			{
 				"matchId": "b3fee059-de71-4db5-8125-6090dd91a428",
@@ -2665,8 +2665,8 @@
 				"url": "",
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-5",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "4fbc029b-7752-4d36-b034-35d1e63d9df2",
@@ -2687,8 +2687,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(1)",
-				"localTeamWR": "6-1",
+				"localTeamPosition": "(2)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "4-4"
 			},
@@ -2711,7 +2711,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.0000877154,-98.2036444553",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(8)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "4-3",
 				"visitingTeamPosition": "(11)",
 				"visitingTeamWR": "3-5"
@@ -2735,7 +2735,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(15)",
+				"localTeamPosition": "(16)",
 				"localTeamWR": "0-7",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "4-4"
@@ -2759,10 +2759,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "4-2",
-				"visitingTeamPosition": "(16)",
-				"visitingTeamWR": "0-7"
+				"localTeamPosition": "(8)",
+				"localTeamWR": "4-3",
+				"visitingTeamPosition": "(15)",
+				"visitingTeamWR": "0-8"
 			}
 		],
 		"id": "f8fcdec3-101b-4a3b-8472-c65577801eba"
@@ -2788,8 +2788,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "6-1",
+				"localTeamPosition": "(1)",
+				"localTeamWR": "7-1",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-5"
 			},
@@ -2812,10 +2812,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "4-2"
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "4-3"
 			},
 			{
 				"matchId": "f3b2ec12-b687-47a4-b356-c678c35e734a",
@@ -2836,7 +2836,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3238790000,-99.1880815000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(11)",
 				"visitingTeamWR": "3-5"
@@ -2860,8 +2860,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.3701533042,-99.2651447945",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(16)",
-				"localTeamWR": "0-7",
+				"localTeamPosition": "(15)",
+				"localTeamWR": "0-8",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-5"
 			},
@@ -2886,8 +2886,8 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "4-4",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(4)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "1937b690-010c-4e8a-8e80-79ee68d3cdbb",
@@ -2910,8 +2910,8 @@
 				"url": "",
 				"localTeamPosition": "(10)",
 				"localTeamWR": "3-4",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "6-1"
+				"visitingTeamPosition": "(2)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "ecc47648-65ee-450c-86ef-6453681c7309",
@@ -2933,8 +2933,8 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "2-4",
-				"visitingTeamPosition": "(8)",
+				"localTeamWR": "2-5",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "4-3"
 			},
 			{
@@ -2956,9 +2956,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(15)",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "0-7"
 			}
 		],
