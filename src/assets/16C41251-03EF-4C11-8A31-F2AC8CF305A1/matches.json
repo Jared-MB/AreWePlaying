@@ -70,8 +70,8 @@
 				"url": "",
 				"localTeamPosition": "(11)",
 				"localTeamWR": "4-9",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "608c2e2f-9663-4c0e-8cdc-7d8772cb8e7e",
@@ -142,7 +142,7 @@
 				"url": "",
 				"localTeamPosition": "(2)",
 				"localTeamWR": "10-3",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			},
 			{
@@ -166,8 +166,8 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "7-7",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "59ce55e9-1b92-4b59-9a1c-30748c6baf67",
@@ -262,7 +262,7 @@
 				"url": "",
 				"localTeamPosition": "(10)",
 				"localTeamWR": "6-7",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			},
 			{
@@ -295,30 +295,6 @@
 	{
 		"data": [
 			{
-				"matchId": "d618a37f-0ee7-4de2-98b2-a1476127f464",
-				"matchNumber": 16,
-				"localTeam": "UDEM",
-				"localTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
-				"visitingTeam": "TEC CEM",
-				"visitingTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
-				"date": "25/09/2026 12:00",
-				"startTime": "25/09/2026 12:00",
-				"endTime": "25/09/2026 14:00",
-				"localTeamPoints": "50",
-				"visitingTeamPoints": "84",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 16 UNIVERSIDAD DE MONTERREY vs TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO",
-				"started": 0,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "9-4"
-			},
-			{
 				"matchId": "da1bc32a-291e-4dd3-9cc4-8cc8cfb97f48",
 				"matchNumber": 18,
 				"localTeam": "UANL",
@@ -343,6 +319,30 @@
 				"visitingTeamWR": "4-9"
 			},
 			{
+				"matchId": "d618a37f-0ee7-4de2-98b2-a1476127f464",
+				"matchNumber": 16,
+				"localTeam": "UDEM",
+				"localTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
+				"visitingTeam": "TEC CEM",
+				"visitingTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
+				"date": "25/09/2026 12:00",
+				"startTime": "25/09/2026 12:00",
+				"endTime": "25/09/2026 14:00",
+				"localTeamPoints": "50",
+				"visitingTeamPoints": "84",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 16 UNIVERSIDAD DE MONTERREY vs TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO",
+				"started": 0,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(12)",
+				"localTeamWR": "4-10",
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "9-4"
+			},
+			{
 				"matchId": "b4dec5e5-04b1-4c23-b10e-21d50ecbe83b",
 				"matchNumber": 19,
 				"localTeam": "TEC TOLUCA",
@@ -361,7 +361,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-13"
@@ -530,7 +530,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "8-4"
 			}
@@ -584,7 +584,7 @@
 				"url": "",
 				"localTeamPosition": "(8)",
 				"localTeamWR": "7-6",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			},
 			{
@@ -607,7 +607,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "8-5"
 			},
@@ -631,7 +631,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-10"
 			},
@@ -678,8 +678,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-13"
 			}
@@ -707,8 +707,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "8-4"
 			},
@@ -737,30 +737,6 @@
 				"visitingTeamWR": "9-4"
 			},
 			{
-				"matchId": "f2126fb6-ecdd-49b0-a3eb-bfd050309e00",
-				"matchNumber": 39,
-				"localTeam": "UPAEP",
-				"localTeamId": "ffb62e29-86a4-4870-96f4-6c2de75bf143",
-				"visitingTeam": "UDEM",
-				"visitingTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
-				"date": "16/10/2026 13:00",
-				"startTime": "16/10/2026 13:05",
-				"endTime": "16/10/2026 14:57",
-				"localTeamPoints": "80",
-				"visitingTeamPoints": "74",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 39 UNIVERSIDAD POPULAR AUTÓNOMA DEL ESTADO DE PUEBLA vs UNIVERSIDAD DE MONTERREY",
-				"started": 0,
-				"location": "GIMNASIO \"EL NIDO\"",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.0479853000,-98.2161428000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(9)",
-				"localTeamWR": "7-7",
-				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
-			},
-			{
 				"matchId": "7ee0bedc-5364-41e5-aa9d-2e810ba6c55d",
 				"matchNumber": 35,
 				"localTeam": "UANL",
@@ -783,6 +759,30 @@
 				"localTeamWR": "6-7",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-10"
+			},
+			{
+				"matchId": "f2126fb6-ecdd-49b0-a3eb-bfd050309e00",
+				"matchNumber": 39,
+				"localTeam": "UPAEP",
+				"localTeamId": "ffb62e29-86a4-4870-96f4-6c2de75bf143",
+				"visitingTeam": "UDEM",
+				"visitingTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
+				"date": "16/10/2026 13:00",
+				"startTime": "16/10/2026 13:05",
+				"endTime": "16/10/2026 14:57",
+				"localTeamPoints": "80",
+				"visitingTeamPoints": "74",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 39 UNIVERSIDAD POPULAR AUTÓNOMA DEL ESTADO DE PUEBLA vs UNIVERSIDAD DE MONTERREY",
+				"started": 0,
+				"location": "GIMNASIO \"EL NIDO\"",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.0479853000,-98.2161428000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(9)",
+				"localTeamWR": "7-7",
+				"visitingTeamPosition": "(12)",
+				"visitingTeamWR": "4-10"
 			},
 			{
 				"matchId": "4ac1d08d-8a5d-4ffa-81eb-e87f7652adbf",
@@ -854,7 +854,7 @@
 				"localTeamPosition": "(11)",
 				"localTeamWR": "4-9",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
 			},
 			{
 				"matchId": "3a36b9f8-76a1-4fd7-ac81-f6d4d77884c6",
@@ -947,8 +947,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(5)",
 				"visitingTeamWR": "9-4"
 			}
@@ -1048,7 +1048,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "8-5"
@@ -1074,8 +1074,8 @@
 				"url": "",
 				"localTeamPosition": "(8)",
 				"localTeamWR": "7-6",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "1f090bdb-e1fb-42c6-bf62-6111b2bcda9e",
@@ -1144,7 +1144,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-10"
@@ -1193,7 +1193,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-13"
 			}
@@ -1221,8 +1221,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "0-12"
 			},
@@ -1271,32 +1271,8 @@
 				"url": "",
 				"localTeamPosition": "(1)",
 				"localTeamWR": "11-1",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
-			},
-			{
-				"matchId": "448b96f7-96d7-41b4-aaca-c94fb75fc1b9",
-				"matchNumber": 56,
-				"localTeam": "UDLAP",
-				"localTeamId": "1a4adb2b-4d18-4dbe-8909-45fd99de06e5",
-				"visitingTeam": "UPAEP",
-				"visitingTeamId": "ffb62e29-86a4-4870-96f4-6c2de75bf143",
-				"date": "30/10/2026 16:00",
-				"startTime": "30/10/2026 16:00",
-				"endTime": "30/10/2026 18:00",
-				"localTeamPoints": "69",
-				"visitingTeamPoints": "58",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 56 UNIVERSIDAD DE LAS AMÉRICAS PUEBLA vs UNIVERSIDAD POPULAR AUTÓNOMA DEL ESTADO DE PUEBLA",
-				"started": 0,
-				"location": "GIMNASIO MORRIS \"MOE\" WILLIAMS",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.0548945000,-98.2845204000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "8-5",
-				"visitingTeamPosition": "(9)",
-				"visitingTeamWR": "7-7"
 			},
 			{
 				"matchId": "9c9695ba-3545-4d1c-a438-73d684ba6e4c",
@@ -1323,6 +1299,30 @@
 				"visitingTeamWR": "4-9"
 			},
 			{
+				"matchId": "448b96f7-96d7-41b4-aaca-c94fb75fc1b9",
+				"matchNumber": 56,
+				"localTeam": "UDLAP",
+				"localTeamId": "1a4adb2b-4d18-4dbe-8909-45fd99de06e5",
+				"visitingTeam": "UPAEP",
+				"visitingTeamId": "ffb62e29-86a4-4870-96f4-6c2de75bf143",
+				"date": "30/10/2026 16:00",
+				"startTime": "30/10/2026 16:00",
+				"endTime": "30/10/2026 18:00",
+				"localTeamPoints": "69",
+				"visitingTeamPoints": "58",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 56 UNIVERSIDAD DE LAS AMÉRICAS PUEBLA vs UNIVERSIDAD POPULAR AUTÓNOMA DEL ESTADO DE PUEBLA",
+				"started": 0,
+				"location": "GIMNASIO MORRIS \"MOE\" WILLIAMS",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.0548945000,-98.2845204000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(7)",
+				"localTeamWR": "8-5",
+				"visitingTeamPosition": "(9)",
+				"visitingTeamWR": "7-7"
+			},
+			{
 				"matchId": "064bc2b9-49cc-4d4e-882a-b327bf4836ba",
 				"matchNumber": 60,
 				"localTeam": "UVAQ",
@@ -1347,30 +1347,6 @@
 				"visitingTeamWR": "10-3"
 			},
 			{
-				"matchId": "bb8a70cf-44ee-458f-85a0-7fc80cb0fea7",
-				"matchNumber": 58,
-				"localTeam": "TEC CEM",
-				"localTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
-				"visitingTeam": "MODELO DE MÉRIDA",
-				"visitingTeamId": "ad606dcd-488d-4d6e-9c0a-3537898aba87",
-				"date": "31/10/2026 13:00",
-				"startTime": "31/10/2026 13:00",
-				"endTime": "31/10/2026 15:00",
-				"localTeamPoints": "91",
-				"visitingTeamPoints": "70",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 58 TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO vs UNIVERSIDAD MODELO DE MÉRIDA",
-				"started": 0,
-				"location": "ARENA BOREGOS CEM",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.5932625000,-99.2291557000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "9-4",
-				"visitingTeamPosition": "(8)",
-				"visitingTeamWR": "7-6"
-			},
-			{
 				"matchId": "bc7e6ee3-fa01-4658-845c-fb80849dabbd",
 				"matchNumber": 66,
 				"localTeam": "CETYS TIJUANA",
@@ -1393,6 +1369,30 @@
 				"localTeamWR": "11-1",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "0-12"
+			},
+			{
+				"matchId": "bb8a70cf-44ee-458f-85a0-7fc80cb0fea7",
+				"matchNumber": 58,
+				"localTeam": "TEC CEM",
+				"localTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
+				"visitingTeam": "MODELO DE MÉRIDA",
+				"visitingTeamId": "ad606dcd-488d-4d6e-9c0a-3537898aba87",
+				"date": "31/10/2026 13:00",
+				"startTime": "31/10/2026 13:00",
+				"endTime": "31/10/2026 15:00",
+				"localTeamPoints": "91",
+				"visitingTeamPoints": "70",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 58 TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO vs UNIVERSIDAD MODELO DE MÉRIDA",
+				"started": 0,
+				"location": "ARENA BOREGOS CEM",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.5932625000,-99.2291557000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "9-4",
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "7-6"
 			},
 			{
 				"matchId": "b4c095a6-0a53-4be1-a9dd-7247719dea66",
@@ -1514,9 +1514,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
-				"visitingTeamPosition": "(3)",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			},
 			{
@@ -1661,7 +1661,7 @@
 				"localTeamPosition": "(8)",
 				"localTeamWR": "7-6",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
 			}
 		],
 		"id": "52170b8f-9a9f-410b-b0a8-56ce512bc659"
@@ -1717,30 +1717,6 @@
 				"visitingTeamWR": "8-4"
 			},
 			{
-				"matchId": "a12ba12d-31db-4149-b9d3-367ac865328f",
-				"matchNumber": 74,
-				"localTeam": "INTERAMERICANA",
-				"localTeamId": "9ea22708-a1af-4f68-97e6-958985ca7803",
-				"visitingTeam": "ANÁHUAC SUR",
-				"visitingTeamId": "a643f690-adb5-4691-ac34-5d0aae92a199",
-				"date": "13/11/2026 13:00",
-				"startTime": "13/11/2026 13:13",
-				"endTime": "13/11/2026 14:53",
-				"localTeamPoints": "76",
-				"visitingTeamPoints": "31",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 74 UNIVERSIDAD INTERAMERICANA DE PUEBLA vs UNIVERSIDAD ANÁHUAC MÉXICO SUR",
-				"started": 0,
-				"location": "GIMNASIO \"NIDO NARANJA\"",
-				"locationUrl": "http://maps.google.com/maps?daddr=18.9995805000,-98.2751013000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(11)",
-				"localTeamWR": "4-9",
-				"visitingTeamPosition": "(15)",
-				"visitingTeamWR": "0-12"
-			},
-			{
 				"matchId": "94b6d660-eb5a-49f7-b970-f5420a7441a5",
 				"matchNumber": 68,
 				"localTeam": "UDLAP",
@@ -1785,8 +1761,32 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "7-7",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
+			},
+			{
+				"matchId": "a12ba12d-31db-4149-b9d3-367ac865328f",
+				"matchNumber": 74,
+				"localTeam": "INTERAMERICANA",
+				"localTeamId": "9ea22708-a1af-4f68-97e6-958985ca7803",
+				"visitingTeam": "ANÁHUAC SUR",
+				"visitingTeamId": "a643f690-adb5-4691-ac34-5d0aae92a199",
+				"date": "13/11/2026 13:00",
+				"startTime": "13/11/2026 13:13",
+				"endTime": "13/11/2026 14:53",
+				"localTeamPoints": "76",
+				"visitingTeamPoints": "31",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 74 UNIVERSIDAD INTERAMERICANA DE PUEBLA vs UNIVERSIDAD ANÁHUAC MÉXICO SUR",
+				"started": 0,
+				"location": "GIMNASIO \"NIDO NARANJA\"",
+				"locationUrl": "http://maps.google.com/maps?daddr=18.9995805000,-98.2751013000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(11)",
+				"localTeamWR": "4-9",
+				"visitingTeamPosition": "(15)",
+				"visitingTeamWR": "0-12"
 			},
 			{
 				"matchId": "0b63c4a7-95ea-49b9-841c-3287d5035627",
@@ -1809,8 +1809,8 @@
 				"url": "",
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-10",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "7054bfce-12c2-4124-b881-7f3c5ecc05f1",
@@ -1832,7 +1832,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(2)",
 				"visitingTeamWR": "10-3"
 			},
@@ -1881,7 +1881,7 @@
 				"url": "",
 				"localTeamPosition": "(11)",
 				"localTeamWR": "4-9",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			},
 			{
@@ -1929,8 +1929,8 @@
 				"url": "",
 				"localTeamPosition": "(7)",
 				"localTeamWR": "8-5",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "27a21910-5e57-4590-af2a-7630b4b87ad0",
@@ -1952,7 +1952,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "6-7"
 			}
@@ -1980,10 +1980,34 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
+			},
+			{
+				"matchId": "4de55cb4-d4ad-44ba-9a86-698fc5ff243e",
+				"matchNumber": 86,
+				"localTeam": "UANL",
+				"localTeamId": "28dfdbf8-1c78-4e39-8ff4-06f7b4c1d2d9",
+				"visitingTeam": "TEC GUADALAJARA",
+				"visitingTeamId": "b0f81ef1-5e11-4d0d-905c-c5e8438f81c2",
+				"date": "20/11/2026 13:00",
+				"startTime": "20/11/2026 13:05",
+				"endTime": "20/11/2026 14:38",
+				"localTeamPoints": "58",
+				"visitingTeamPoints": "69",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 86 UNIVERSIDAD AUTÓNOMA DE NUEVO LEÓN vs TECNOLÓGICO DE MONTERREY CAMPUS GUADALAJARA",
+				"started": 0,
+				"location": "GIMNASIO \"LUIS E. TODD\"",
+				"locationUrl": "http://maps.google.com/maps?daddr=25.7270386000,-100.3134005000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(10)",
+				"localTeamWR": "6-7",
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "163d1bc1-a5fd-435a-adb2-e109efa37ab1",
@@ -2008,30 +2032,6 @@
 				"localTeamWR": "7-7",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "7-6"
-			},
-			{
-				"matchId": "4de55cb4-d4ad-44ba-9a86-698fc5ff243e",
-				"matchNumber": 86,
-				"localTeam": "UANL",
-				"localTeamId": "28dfdbf8-1c78-4e39-8ff4-06f7b4c1d2d9",
-				"visitingTeam": "TEC GUADALAJARA",
-				"visitingTeamId": "b0f81ef1-5e11-4d0d-905c-c5e8438f81c2",
-				"date": "20/11/2026 13:00",
-				"startTime": "20/11/2026 13:05",
-				"endTime": "20/11/2026 14:38",
-				"localTeamPoints": "58",
-				"visitingTeamPoints": "69",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 86 UNIVERSIDAD AUTÓNOMA DE NUEVO LEÓN vs TECNOLÓGICO DE MONTERREY CAMPUS GUADALAJARA",
-				"started": 0,
-				"location": "GIMNASIO \"LUIS E. TODD\"",
-				"locationUrl": "http://maps.google.com/maps?daddr=25.7270386000,-100.3134005000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "6-7",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
 			},
 			{
 				"matchId": "70291bc7-12df-411e-8417-07f8443d79ea",
@@ -2106,30 +2106,6 @@
 				"visitingTeamWR": "11-1"
 			},
 			{
-				"matchId": "1eb17e5d-9577-418e-b865-54f0babce1aa",
-				"matchNumber": 88,
-				"localTeam": "TEC MONTERREY",
-				"localTeamId": "9ca7c63c-1626-4848-8ef2-d7c650af99b8",
-				"visitingTeam": "TEC GUADALAJARA",
-				"visitingTeamId": "b0f81ef1-5e11-4d0d-905c-c5e8438f81c2",
-				"date": "21/11/2026 12:00",
-				"startTime": "21/11/2026 12:00",
-				"endTime": "21/11/2026 14:00",
-				"localTeamPoints": "61",
-				"visitingTeamPoints": "65",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 88 TECNOLÓGICO DE MONTERREY CAMPUS MONTERREY vs TECNOLÓGICO DE MONTERREY CAMPUS GUADALAJARA",
-				"started": 0,
-				"location": "GIMNASIO WELLNESS CENTER",
-				"locationUrl": "http://maps.google.com/maps?daddr=25.6531123000,-100.2878091000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "10-3",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
-			},
-			{
 				"matchId": "b405bc10-1cce-4106-9f87-26c1fde49e06",
 				"matchNumber": 83,
 				"localTeam": "INTERAMERICANA",
@@ -2152,6 +2128,30 @@
 				"localTeamWR": "4-9",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "7-6"
+			},
+			{
+				"matchId": "1eb17e5d-9577-418e-b865-54f0babce1aa",
+				"matchNumber": 88,
+				"localTeam": "TEC MONTERREY",
+				"localTeamId": "9ca7c63c-1626-4848-8ef2-d7c650af99b8",
+				"visitingTeam": "TEC GUADALAJARA",
+				"visitingTeamId": "b0f81ef1-5e11-4d0d-905c-c5e8438f81c2",
+				"date": "21/11/2026 12:00",
+				"startTime": "21/11/2026 12:00",
+				"endTime": "21/11/2026 14:00",
+				"localTeamPoints": "61",
+				"visitingTeamPoints": "65",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 88 TECNOLÓGICO DE MONTERREY CAMPUS MONTERREY vs TECNOLÓGICO DE MONTERREY CAMPUS GUADALAJARA",
+				"started": 0,
+				"location": "GIMNASIO WELLNESS CENTER",
+				"locationUrl": "http://maps.google.com/maps?daddr=25.6531123000,-100.2878091000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(2)",
+				"localTeamWR": "10-3",
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "27d18e80-bcd1-4e31-a258-eda61c673613",
@@ -2199,7 +2199,7 @@
 				"localTeamPosition": "(15)",
 				"localTeamWR": "0-12",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
 			}
 		],
 		"id": "d26ccc49-d650-4868-82e5-ed44427ee947"
@@ -2231,30 +2231,6 @@
 				"visitingTeamWR": "9-4"
 			},
 			{
-				"matchId": "988c1247-5cd3-4772-b7e6-9d4b28d1250b",
-				"matchNumber": 90,
-				"localTeam": "TEC TOLUCA",
-				"localTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
-				"visitingTeam": "TEC CEM",
-				"visitingTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
-				"date": "27/11/2026 13:00",
-				"startTime": "27/11/2026 13:00",
-				"endTime": "27/11/2026 15:00",
-				"localTeamPoints": "75",
-				"visitingTeamPoints": "73",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 90 TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA vs TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO",
-				"started": 0,
-				"location": "ARENA BORREGOS \"CUBO DE HIELO\" TOLUCA",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(3)",
-				"localTeamWR": "10-3",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "9-4"
-			},
-			{
 				"matchId": "4e721802-bbbe-49d4-aef2-0ab7df7de417",
 				"matchNumber": 94,
 				"localTeam": "CETYS TIJUANA",
@@ -2276,7 +2252,31 @@
 				"localTeamPosition": "(1)",
 				"localTeamWR": "11-1",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
+			},
+			{
+				"matchId": "988c1247-5cd3-4772-b7e6-9d4b28d1250b",
+				"matchNumber": 90,
+				"localTeam": "TEC TOLUCA",
+				"localTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
+				"visitingTeam": "TEC CEM",
+				"visitingTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
+				"date": "27/11/2026 13:00",
+				"startTime": "27/11/2026 13:00",
+				"endTime": "27/11/2026 15:00",
+				"localTeamPoints": "75",
+				"visitingTeamPoints": "73",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 90 TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA vs TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO",
+				"started": 0,
+				"location": "ARENA BORREGOS \"CUBO DE HIELO\" TOLUCA",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(4)",
+				"localTeamWR": "10-3",
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "9-4"
 			},
 			{
 				"matchId": "270726a8-4322-4c8a-8ddc-0e7f48ccbed9",
@@ -2334,21 +2334,21 @@
 				"visitingTeam": "UDEM",
 				"visitingTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
 				"date": "28/11/2026 10:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
+				"startTime": "28/11/2026 10:00",
+				"endTime": "28/11/2026 12:00",
+				"localTeamPoints": "69",
+				"visitingTeamPoints": "58",
+				"period": "CUARTO 4",
 				"name": "PARTIDO 99 TECNOLÓGICO DE MONTERREY CAMPUS GUADALAJARA vs UNIVERSIDAD DE MONTERREY",
-				"started": 1,
+				"started": 0,
 				"location": "ARENA BORREGOS \"DOMO DEPORTIVO\" GUADALAJARA",
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
 			},
 			{
 				"matchId": "de0fbb4c-7275-462f-bae5-20251635ff7b",
@@ -2369,34 +2369,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "8-4"
-			},
-			{
-				"matchId": "be17861a-71ba-415b-ab97-4c51345ddf9c",
-				"matchNumber": 95,
-				"localTeam": "UVAQ",
-				"localTeamId": "53456a3c-f31c-44e7-9437-7fb8e8a68b78",
-				"visitingTeam": "UPAEP",
-				"visitingTeamId": "ffb62e29-86a4-4870-96f4-6c2de75bf143",
-				"date": "28/11/2026 14:00",
-				"startTime": "28/11/2026 14:03",
-				"endTime": "28/11/2026 16:04",
-				"localTeamPoints": "61",
-				"visitingTeamPoints": "64",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 95 UNIVERSIDAD VASCO DE QUIROGA vs UNIVERSIDAD POPULAR AUTÓNOMA DEL ESTADO DE PUEBLA",
-				"started": 0,
-				"location": "AUDITORIO UNIVERSITARIO \"ING. CÉSAR NAVA MIRANDA\"",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.6754924000,-101.1796440000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(14)",
-				"localTeamWR": "1-13",
-				"visitingTeamPosition": "(9)",
-				"visitingTeamWR": "7-7"
 			},
 			{
 				"matchId": "f2a338fa-c841-4a1d-988e-f264d64c7933",
@@ -2421,6 +2397,30 @@
 				"localTeamWR": "6-7",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "7-6"
+			},
+			{
+				"matchId": "be17861a-71ba-415b-ab97-4c51345ddf9c",
+				"matchNumber": 95,
+				"localTeam": "UVAQ",
+				"localTeamId": "53456a3c-f31c-44e7-9437-7fb8e8a68b78",
+				"visitingTeam": "UPAEP",
+				"visitingTeamId": "ffb62e29-86a4-4870-96f4-6c2de75bf143",
+				"date": "28/11/2026 14:00",
+				"startTime": "28/11/2026 14:03",
+				"endTime": "28/11/2026 16:04",
+				"localTeamPoints": "61",
+				"visitingTeamPoints": "64",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 95 UNIVERSIDAD VASCO DE QUIROGA vs UNIVERSIDAD POPULAR AUTÓNOMA DEL ESTADO DE PUEBLA",
+				"started": 0,
+				"location": "AUDITORIO UNIVERSITARIO \"ING. CÉSAR NAVA MIRANDA\"",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.6754924000,-101.1796440000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(14)",
+				"localTeamWR": "1-13",
+				"visitingTeamPosition": "(9)",
+				"visitingTeamWR": "7-7"
 			}
 		],
 		"id": "dc9f8ccc-a0c4-42b6-a6de-0884734c3dc9"
@@ -2446,7 +2446,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "0-12"
@@ -2544,8 +2544,8 @@
 				"url": "",
 				"localTeamPosition": "(1)",
 				"localTeamWR": "11-1",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			}
 		],
 		"id": "9c1866e5-6aea-4d11-a20b-6d2f0d3b5ead"
@@ -2571,10 +2571,34 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(11)",
 				"visitingTeamWR": "4-9"
+			},
+			{
+				"matchId": "ce3e2241-6be4-4a12-899b-39a92813fc9d",
+				"matchNumber": 109,
+				"localTeam": "TEC TOLUCA",
+				"localTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
+				"visitingTeam": "UANL",
+				"visitingTeamId": "28dfdbf8-1c78-4e39-8ff4-06f7b4c1d2d9",
+				"date": "05/02/2027 13:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 109 TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA vs UNIVERSIDAD AUTÓNOMA DE NUEVO LEÓN",
+				"started": 1,
+				"location": "ARENA BORREGOS \"CUBO DE HIELO\" TOLUCA",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(4)",
+				"localTeamWR": "10-3",
+				"visitingTeamPosition": "(10)",
+				"visitingTeamWR": "6-7"
 			},
 			{
 				"matchId": "e298eee7-59e3-4de9-8563-eadd67cdade3",
@@ -2599,30 +2623,6 @@
 				"localTeamWR": "11-1",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "7-7"
-			},
-			{
-				"matchId": "ce3e2241-6be4-4a12-899b-39a92813fc9d",
-				"matchNumber": 109,
-				"localTeam": "TEC TOLUCA",
-				"localTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
-				"visitingTeam": "UANL",
-				"visitingTeamId": "28dfdbf8-1c78-4e39-8ff4-06f7b4c1d2d9",
-				"date": "05/02/2027 13:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 109 TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA vs UNIVERSIDAD AUTÓNOMA DE NUEVO LEÓN",
-				"started": 1,
-				"location": "ARENA BORREGOS \"CUBO DE HIELO\" TOLUCA",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(3)",
-				"localTeamWR": "10-3",
-				"visitingTeamPosition": "(10)",
-				"visitingTeamWR": "6-7"
 			},
 			{
 				"matchId": "40d7e94a-bafe-4a0e-bdb4-37f330975ffc",
@@ -2715,8 +2715,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "7-7"
 			},
@@ -2763,7 +2763,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(2)",
 				"visitingTeamWR": "10-3"
@@ -2836,7 +2836,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "7-6"
 			}
@@ -2918,6 +2918,30 @@
 				"visitingTeamWR": "2-10"
 			},
 			{
+				"matchId": "b037649b-bd8b-4f98-be2f-7b1dcef70a9f",
+				"matchNumber": 121,
+				"localTeam": "ANÁHUAC NORTE",
+				"localTeamId": "1fd01df7-224f-49f1-bede-d7493262cc8f",
+				"visitingTeam": "UDEM",
+				"visitingTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
+				"date": "12/02/2027 18:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 121 UNIVERSIDAD ANÁHUAC MÉXICO NORTE vs UNIVERSIDAD DE MONTERREY",
+				"started": 1,
+				"location": "DOMO CASTEL CLETO - REYES",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.5420891000,-99.1819830000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(6)",
+				"localTeamWR": "8-4",
+				"visitingTeamPosition": "(12)",
+				"visitingTeamWR": "4-10"
+			},
+			{
 				"matchId": "c36dd809-ce7b-4fc5-b7c3-098baa0a8952",
 				"matchNumber": 124,
 				"localTeam": "UVAQ",
@@ -2940,30 +2964,6 @@
 				"localTeamWR": "1-13",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "0-12"
-			},
-			{
-				"matchId": "b037649b-bd8b-4f98-be2f-7b1dcef70a9f",
-				"matchNumber": 121,
-				"localTeam": "ANÁHUAC NORTE",
-				"localTeamId": "1fd01df7-224f-49f1-bede-d7493262cc8f",
-				"visitingTeam": "UDEM",
-				"visitingTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
-				"date": "12/02/2027 18:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 121 UNIVERSIDAD ANÁHUAC MÉXICO NORTE vs UNIVERSIDAD DE MONTERREY",
-				"started": 1,
-				"location": "DOMO CASTEL CLETO - REYES",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.5420891000,-99.1819830000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "8-4",
-				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
 			},
 			{
 				"matchId": "747aa7c5-0781-4bbc-be15-f3ce0a2cef3f",
@@ -3034,7 +3034,7 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "1-13",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			},
 			{
@@ -3059,7 +3059,7 @@
 				"localTeamPosition": "(5)",
 				"localTeamWR": "9-4",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
 			},
 			{
 				"matchId": "c0873663-b154-4df0-8144-4135ebd22593",
@@ -3160,7 +3160,7 @@
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-10",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
 			},
 			{
 				"matchId": "684e0655-3082-4396-bf91-eae327f6dbba",
@@ -3207,8 +3207,8 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "1-13",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "17e2f2be-3448-4131-90b7-588d14c9c9b1",
@@ -3229,34 +3229,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "7-6"
-			},
-			{
-				"matchId": "8075fc59-fba3-4b8a-b8f9-33b6974131b4",
-				"matchNumber": 137,
-				"localTeam": "TEC MONTERREY",
-				"localTeamId": "9ca7c63c-1626-4848-8ef2-d7c650af99b8",
-				"visitingTeam": "TEC CEM",
-				"visitingTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
-				"date": "20/02/2027 14:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 137 TECNOLÓGICO DE MONTERREY CAMPUS MONTERREY vs TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO",
-				"started": 1,
-				"location": "GIMNASIO WELLNESS CENTER",
-				"locationUrl": "http://maps.google.com/maps?daddr=25.6531123000,-100.2878091000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "10-3",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "9-4"
 			},
 			{
 				"matchId": "3ee5805a-b05c-4bcf-a0d4-07f5b52ab2ac",
@@ -3283,6 +3259,30 @@
 				"visitingTeamWR": "8-4"
 			},
 			{
+				"matchId": "8075fc59-fba3-4b8a-b8f9-33b6974131b4",
+				"matchNumber": 137,
+				"localTeam": "TEC MONTERREY",
+				"localTeamId": "9ca7c63c-1626-4848-8ef2-d7c650af99b8",
+				"visitingTeam": "TEC CEM",
+				"visitingTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
+				"date": "20/02/2027 14:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 137 TECNOLÓGICO DE MONTERREY CAMPUS MONTERREY vs TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO",
+				"started": 1,
+				"location": "GIMNASIO WELLNESS CENTER",
+				"locationUrl": "http://maps.google.com/maps?daddr=25.6531123000,-100.2878091000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(2)",
+				"localTeamWR": "10-3",
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "9-4"
+			},
+			{
 				"matchId": "7b299fa1-af48-4651-8b51-16efcb9ad1f0",
 				"matchNumber": 136,
 				"localTeam": "UDLAP",
@@ -3304,7 +3304,7 @@
 				"localTeamPosition": "(7)",
 				"localTeamWR": "8-5",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
 			}
 		],
 		"id": "996f2c1b-9769-4e4e-bf54-9b30c09ec799"
@@ -3365,30 +3365,6 @@
 	{
 		"data": [
 			{
-				"matchId": "ded6feac-a48c-4aaf-9f47-0fd55d770b9d",
-				"matchNumber": 140,
-				"localTeam": "TEC HIDALGO",
-				"localTeamId": "cabd406f-5a61-4453-8a54-640766b87506",
-				"visitingTeam": "TEC MONTERREY",
-				"visitingTeamId": "9ca7c63c-1626-4848-8ef2-d7c650af99b8",
-				"date": "05/03/2027 16:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 140 TECNOLÓGICO DE MONTERREY CAMPUS HIDALGO vs TECNOLÓGICO DE MONTERREY CAMPUS MONTERREY",
-				"started": 1,
-				"location": "ARENA BORREGOS \"AZUL\" HIDALGO",
-				"locationUrl": "http://maps.google.com/maps?daddr=20.0952289000,-98.7696671000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(13)",
-				"localTeamWR": "2-10",
-				"visitingTeamPosition": "(2)",
-				"visitingTeamWR": "10-3"
-			},
-			{
 				"matchId": "d527b07d-a021-481b-91f6-6f7c48a91d00",
 				"matchNumber": 142,
 				"localTeam": "ANÁHUAC NORTE",
@@ -3411,6 +3387,30 @@
 				"localTeamWR": "8-4",
 				"visitingTeamPosition": "(1)",
 				"visitingTeamWR": "11-1"
+			},
+			{
+				"matchId": "ded6feac-a48c-4aaf-9f47-0fd55d770b9d",
+				"matchNumber": 140,
+				"localTeam": "TEC HIDALGO",
+				"localTeamId": "cabd406f-5a61-4453-8a54-640766b87506",
+				"visitingTeam": "TEC MONTERREY",
+				"visitingTeamId": "9ca7c63c-1626-4848-8ef2-d7c650af99b8",
+				"date": "05/03/2027 16:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 140 TECNOLÓGICO DE MONTERREY CAMPUS HIDALGO vs TECNOLÓGICO DE MONTERREY CAMPUS MONTERREY",
+				"started": 1,
+				"location": "ARENA BORREGOS \"AZUL\" HIDALGO",
+				"locationUrl": "http://maps.google.com/maps?daddr=20.0952289000,-98.7696671000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(13)",
+				"localTeamWR": "2-10",
+				"visitingTeamPosition": "(2)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "be9bb897-916b-414e-8271-a7a7f1665101",
@@ -3437,6 +3437,30 @@
 				"visitingTeamWR": "6-7"
 			},
 			{
+				"matchId": "7174a749-ea60-4b63-b8e8-025c48055035",
+				"matchNumber": 144,
+				"localTeam": "UDEM",
+				"localTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
+				"visitingTeam": "INTERAMERICANA",
+				"visitingTeamId": "9ea22708-a1af-4f68-97e6-958985ca7803",
+				"date": "05/03/2027 19:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 144 UNIVERSIDAD DE MONTERREY vs UNIVERSIDAD INTERAMERICANA DE PUEBLA",
+				"started": 1,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(12)",
+				"localTeamWR": "4-10",
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "4-9"
+			},
+			{
 				"matchId": "c33c1bdd-b342-4874-9ef0-ee580cb75e50",
 				"matchNumber": 141,
 				"localTeam": "TEC CEM",
@@ -3457,56 +3481,8 @@
 				"url": "",
 				"localTeamPosition": "(5)",
 				"localTeamWR": "9-4",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
-			},
-			{
-				"matchId": "7174a749-ea60-4b63-b8e8-025c48055035",
-				"matchNumber": 144,
-				"localTeam": "UDEM",
-				"localTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
-				"visitingTeam": "INTERAMERICANA",
-				"visitingTeamId": "9ea22708-a1af-4f68-97e6-958985ca7803",
-				"date": "05/03/2027 19:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 144 UNIVERSIDAD DE MONTERREY vs UNIVERSIDAD INTERAMERICANA DE PUEBLA",
-				"started": 1,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
-				"visitingTeamPosition": "(11)",
-				"visitingTeamWR": "4-9"
-			},
-			{
-				"matchId": "8b472f04-22ab-4d36-b01d-472ec5a6bb6e",
-				"matchNumber": 147,
-				"localTeam": "TEC CEM",
-				"localTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
-				"visitingTeam": "CETYS TIJUANA",
-				"visitingTeamId": "b1dd64e2-580c-4f27-bff9-fb3cb1394aa7",
-				"date": "06/03/2027 13:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 147 TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO vs CENTRO DE ENSEÑANZA TÉCNICA Y SUPERIOR TIJUANA",
-				"started": 1,
-				"location": "ARENA BOREGOS CEM",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.5932625000,-99.2291557000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "9-4",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "7a87a1d1-09e0-4a7b-a55f-f6a680d22029",
@@ -3533,6 +3509,30 @@
 				"visitingTeamWR": "6-7"
 			},
 			{
+				"matchId": "8b472f04-22ab-4d36-b01d-472ec5a6bb6e",
+				"matchNumber": 147,
+				"localTeam": "TEC CEM",
+				"localTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
+				"visitingTeam": "CETYS TIJUANA",
+				"visitingTeamId": "b1dd64e2-580c-4f27-bff9-fb3cb1394aa7",
+				"date": "06/03/2027 13:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 147 TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO vs CENTRO DE ENSEÑANZA TÉCNICA Y SUPERIOR TIJUANA",
+				"started": 1,
+				"location": "ARENA BOREGOS CEM",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.5932625000,-99.2291557000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "9-4",
+				"visitingTeamPosition": "(1)",
+				"visitingTeamWR": "11-1"
+			},
+			{
 				"matchId": "fd9e274c-999f-4260-97e4-f5069de53b60",
 				"matchNumber": 148,
 				"localTeam": "ANÁHUAC NORTE",
@@ -3553,8 +3553,8 @@
 				"url": "",
 				"localTeamPosition": "(6)",
 				"localTeamWR": "8-4",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "bce23992-adb2-43a2-9aa6-4905056b200e",
@@ -3624,7 +3624,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "7-7"
 			}
@@ -3652,34 +3652,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "7-6"
-			},
-			{
-				"matchId": "f0357be5-6188-40d4-b0b9-82dbd444c11f",
-				"matchNumber": 153,
-				"localTeam": "INTERAMERICANA",
-				"localTeamId": "9ea22708-a1af-4f68-97e6-958985ca7803",
-				"visitingTeam": "TEC CEM",
-				"visitingTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
-				"date": "12/03/2027 13:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 153 UNIVERSIDAD INTERAMERICANA DE PUEBLA vs TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO",
-				"started": 1,
-				"location": "GIMNASIO \"NIDO NARANJA\"",
-				"locationUrl": "http://maps.google.com/maps?daddr=18.9995805000,-98.2751013000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(11)",
-				"localTeamWR": "4-9",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "9-4"
 			},
 			{
 				"matchId": "2be782f5-cf88-430a-83e9-99a6e87dcc24",
@@ -3730,6 +3706,30 @@
 				"visitingTeamWR": "8-4"
 			},
 			{
+				"matchId": "f0357be5-6188-40d4-b0b9-82dbd444c11f",
+				"matchNumber": 153,
+				"localTeam": "INTERAMERICANA",
+				"localTeamId": "9ea22708-a1af-4f68-97e6-958985ca7803",
+				"visitingTeam": "TEC CEM",
+				"visitingTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
+				"date": "12/03/2027 13:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 153 UNIVERSIDAD INTERAMERICANA DE PUEBLA vs TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO",
+				"started": 1,
+				"location": "GIMNASIO \"NIDO NARANJA\"",
+				"locationUrl": "http://maps.google.com/maps?daddr=18.9995805000,-98.2751013000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(11)",
+				"localTeamWR": "4-9",
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "9-4"
+			},
+			{
 				"matchId": "ef62fc44-49e3-4da4-b88a-de0be35c5a29",
 				"matchNumber": 151,
 				"localTeam": "TEC HIDALGO",
@@ -3750,7 +3750,7 @@
 				"url": "",
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-10",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			},
 			{
@@ -3823,7 +3823,7 @@
 				"localTeamPosition": "(14)",
 				"localTeamWR": "1-13",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
 			},
 			{
 				"matchId": "f21cdd19-a88c-43a7-a78b-e8a1931b7301",
@@ -3894,7 +3894,7 @@
 				"url": "",
 				"localTeamPosition": "(7)",
 				"localTeamWR": "8-5",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			}
 		],
@@ -3927,28 +3927,28 @@
 				"visitingTeamWR": "8-5"
 			},
 			{
-				"matchId": "58e653d8-a0ca-4b7f-a3cf-d4c86c8c5327",
-				"matchNumber": 167,
-				"localTeam": "TEC TOLUCA",
-				"localTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
-				"visitingTeam": "TEC GUADALAJARA",
-				"visitingTeamId": "b0f81ef1-5e11-4d0d-905c-c5e8438f81c2",
+				"matchId": "089461ce-80c7-4ad2-b6a9-669b49caf864",
+				"matchNumber": 162,
+				"localTeam": "INTERAMERICANA",
+				"localTeamId": "9ea22708-a1af-4f68-97e6-958985ca7803",
+				"visitingTeam": "UDLAP",
+				"visitingTeamId": "1a4adb2b-4d18-4dbe-8909-45fd99de06e5",
 				"date": "19/03/2027 13:00",
 				"startTime": "-",
 				"endTime": "-",
 				"localTeamPoints": "-",
 				"visitingTeamPoints": "-",
 				"period": "-",
-				"name": "PARTIDO 167 TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA vs TECNOLÓGICO DE MONTERREY CAMPUS GUADALAJARA",
+				"name": "PARTIDO 162 UNIVERSIDAD INTERAMERICANA DE PUEBLA vs UNIVERSIDAD DE LAS AMÉRICAS PUEBLA",
 				"started": 1,
-				"location": "ARENA BORREGOS \"CUBO DE HIELO\" TOLUCA",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
+				"location": "GIMNASIO \"NIDO NARANJA\"",
+				"locationUrl": "http://maps.google.com/maps?daddr=18.9995805000,-98.2751013000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
-				"localTeamWR": "10-3",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"localTeamPosition": "(11)",
+				"localTeamWR": "4-9",
+				"visitingTeamPosition": "(7)",
+				"visitingTeamWR": "8-5"
 			},
 			{
 				"matchId": "6dc4e82f-3db5-43b6-9578-84b393146f55",
@@ -3999,28 +3999,28 @@
 				"visitingTeamWR": "1-13"
 			},
 			{
-				"matchId": "089461ce-80c7-4ad2-b6a9-669b49caf864",
-				"matchNumber": 162,
-				"localTeam": "INTERAMERICANA",
-				"localTeamId": "9ea22708-a1af-4f68-97e6-958985ca7803",
-				"visitingTeam": "UDLAP",
-				"visitingTeamId": "1a4adb2b-4d18-4dbe-8909-45fd99de06e5",
+				"matchId": "58e653d8-a0ca-4b7f-a3cf-d4c86c8c5327",
+				"matchNumber": 167,
+				"localTeam": "TEC TOLUCA",
+				"localTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
+				"visitingTeam": "TEC GUADALAJARA",
+				"visitingTeamId": "b0f81ef1-5e11-4d0d-905c-c5e8438f81c2",
 				"date": "19/03/2027 13:00",
 				"startTime": "-",
 				"endTime": "-",
 				"localTeamPoints": "-",
 				"visitingTeamPoints": "-",
 				"period": "-",
-				"name": "PARTIDO 162 UNIVERSIDAD INTERAMERICANA DE PUEBLA vs UNIVERSIDAD DE LAS AMÉRICAS PUEBLA",
+				"name": "PARTIDO 167 TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA vs TECNOLÓGICO DE MONTERREY CAMPUS GUADALAJARA",
 				"started": 1,
-				"location": "GIMNASIO \"NIDO NARANJA\"",
-				"locationUrl": "http://maps.google.com/maps?daddr=18.9995805000,-98.2751013000",
+				"location": "ARENA BORREGOS \"CUBO DE HIELO\" TOLUCA",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
-				"localTeamWR": "4-9",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "8-5"
+				"localTeamPosition": "(4)",
+				"localTeamWR": "10-3",
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "bbdd1d75-8e4f-4901-8ecf-6d16d2ce257e",
@@ -4139,8 +4139,8 @@
 				"url": "",
 				"localTeamPosition": "(15)",
 				"localTeamWR": "0-12",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "95276f45-28ae-4d77-a270-a77e1770b732",
@@ -4161,7 +4161,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(1)",
 				"visitingTeamWR": "11-1"
@@ -4214,8 +4214,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "8-5"
 			},
@@ -4238,7 +4238,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(11)",
 				"visitingTeamWR": "4-9"
@@ -4289,7 +4289,7 @@
 				"localTeamPosition": "(10)",
 				"localTeamWR": "6-7",
 				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
+				"visitingTeamWR": "4-10"
 			},
 			{
 				"matchId": "af0ba6ec-6c0a-487e-b9cd-9c6b56848b32",
@@ -4358,10 +4358,34 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-10"
+			},
+			{
+				"matchId": "1af5d361-83ab-4e78-b1db-62ab20943374",
+				"matchNumber": 182,
+				"localTeam": "TEC MONTERREY",
+				"localTeamId": "9ca7c63c-1626-4848-8ef2-d7c650af99b8",
+				"visitingTeam": "UDEM",
+				"visitingTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
+				"date": "03/04/2027 12:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 182 TECNOLÓGICO DE MONTERREY CAMPUS MONTERREY vs UNIVERSIDAD DE MONTERREY",
+				"started": 1,
+				"location": "GIMNASIO WELLNESS CENTER",
+				"locationUrl": "http://maps.google.com/maps?daddr=25.6531123000,-100.2878091000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(2)",
+				"localTeamWR": "10-3",
+				"visitingTeamPosition": "(12)",
+				"visitingTeamWR": "4-10"
 			},
 			{
 				"matchId": "61e4aae6-9d51-4576-9f4f-70bf28bae2cb",
@@ -4388,30 +4412,6 @@
 				"visitingTeamWR": "4-9"
 			},
 			{
-				"matchId": "1af5d361-83ab-4e78-b1db-62ab20943374",
-				"matchNumber": 182,
-				"localTeam": "TEC MONTERREY",
-				"localTeamId": "9ca7c63c-1626-4848-8ef2-d7c650af99b8",
-				"visitingTeam": "UDEM",
-				"visitingTeamId": "17d80011-c03f-41e7-a10a-6d491f2f6b9c",
-				"date": "03/04/2027 12:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 182 TECNOLÓGICO DE MONTERREY CAMPUS MONTERREY vs UNIVERSIDAD DE MONTERREY",
-				"started": 1,
-				"location": "GIMNASIO WELLNESS CENTER",
-				"locationUrl": "http://maps.google.com/maps?daddr=25.6531123000,-100.2878091000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(2)",
-				"localTeamWR": "10-3",
-				"visitingTeamPosition": "(12)",
-				"visitingTeamWR": "4-9"
-			},
-			{
 				"matchId": "5cf16c3c-a91f-41a0-b27e-174d0c51639b",
 				"matchNumber": 183,
 				"localTeam": "TEC TOLUCA",
@@ -4430,7 +4430,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2671251000,-99.7057513000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(3)",
+				"localTeamPosition": "(4)",
 				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "7-7"
@@ -4507,8 +4507,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(2)",
 				"visitingTeamWR": "10-3"
 			},
@@ -4561,30 +4561,6 @@
 				"visitingTeamWR": "9-4"
 			},
 			{
-				"matchId": "9539f69b-a34a-4b9b-9900-f10001118561",
-				"matchNumber": 185,
-				"localTeam": "UVAQ",
-				"localTeamId": "53456a3c-f31c-44e7-9437-7fb8e8a68b78",
-				"visitingTeam": "TEC HIDALGO",
-				"visitingTeamId": "cabd406f-5a61-4453-8a54-640766b87506",
-				"date": "09/04/2027 18:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 185 UNIVERSIDAD VASCO DE QUIROGA vs TECNOLÓGICO DE MONTERREY CAMPUS HIDALGO",
-				"started": 1,
-				"location": "AUDITORIO UNIVERSITARIO \"ING. CÉSAR NAVA MIRANDA\"",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.6754924000,-101.1796440000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(14)",
-				"localTeamWR": "1-13",
-				"visitingTeamPosition": "(13)",
-				"visitingTeamWR": "2-10"
-			},
-			{
 				"matchId": "1d5f82ea-dff1-47d6-ad83-92e361151360",
 				"matchNumber": 188,
 				"localTeam": "MODELO DE MÉRIDA",
@@ -4609,6 +4585,30 @@
 				"visitingTeamWR": "7-7"
 			},
 			{
+				"matchId": "9539f69b-a34a-4b9b-9900-f10001118561",
+				"matchNumber": 185,
+				"localTeam": "UVAQ",
+				"localTeamId": "53456a3c-f31c-44e7-9437-7fb8e8a68b78",
+				"visitingTeam": "TEC HIDALGO",
+				"visitingTeamId": "cabd406f-5a61-4453-8a54-640766b87506",
+				"date": "09/04/2027 18:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 185 UNIVERSIDAD VASCO DE QUIROGA vs TECNOLÓGICO DE MONTERREY CAMPUS HIDALGO",
+				"started": 1,
+				"location": "AUDITORIO UNIVERSITARIO \"ING. CÉSAR NAVA MIRANDA\"",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.6754924000,-101.1796440000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(14)",
+				"localTeamWR": "1-13",
+				"visitingTeamPosition": "(13)",
+				"visitingTeamWR": "2-10"
+			},
+			{
 				"matchId": "e411013a-605e-415a-917d-2aa9810d612c",
 				"matchNumber": 189,
 				"localTeam": "UDEM",
@@ -4628,7 +4628,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "0-12"
 			},
@@ -4651,8 +4651,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "6-7"
 			},
@@ -4724,8 +4724,8 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
-				"visitingTeamPosition": "(3)",
+				"localTeamWR": "4-10",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			},
 			{
@@ -4782,30 +4782,6 @@
 				"visitingTeamWR": "1-13"
 			},
 			{
-				"matchId": "77547a5f-8b05-46c1-80b5-e68020cef74d",
-				"matchNumber": 196,
-				"localTeam": "ANÁHUAC NORTE",
-				"localTeamId": "1fd01df7-224f-49f1-bede-d7493262cc8f",
-				"visitingTeam": "TEC TOLUCA",
-				"visitingTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
-				"date": "16/04/2027 18:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 196 UNIVERSIDAD ANÁHUAC MÉXICO NORTE vs TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA",
-				"started": 1,
-				"location": "DOMO CASTEL CLETO - REYES",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.5420891000,-99.1819830000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(6)",
-				"localTeamWR": "8-4",
-				"visitingTeamPosition": "(3)",
-				"visitingTeamWR": "10-3"
-			},
-			{
 				"matchId": "97802b16-ae37-4672-983a-67da0783fab4",
 				"matchNumber": 197,
 				"localTeam": "MODELO DE MÉRIDA",
@@ -4830,6 +4806,30 @@
 				"visitingTeamWR": "6-7"
 			},
 			{
+				"matchId": "77547a5f-8b05-46c1-80b5-e68020cef74d",
+				"matchNumber": 196,
+				"localTeam": "ANÁHUAC NORTE",
+				"localTeamId": "1fd01df7-224f-49f1-bede-d7493262cc8f",
+				"visitingTeam": "TEC TOLUCA",
+				"visitingTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
+				"date": "16/04/2027 18:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 196 UNIVERSIDAD ANÁHUAC MÉXICO NORTE vs TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA",
+				"started": 1,
+				"location": "DOMO CASTEL CLETO - REYES",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.5420891000,-99.1819830000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(6)",
+				"localTeamWR": "8-4",
+				"visitingTeamPosition": "(4)",
+				"visitingTeamWR": "10-3"
+			},
+			{
 				"matchId": "8dc2e366-00eb-43e3-bb15-eb0fc1752eda",
 				"matchNumber": 199,
 				"localTeam": "UDEM",
@@ -4849,9 +4849,9 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
-				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "9-3"
+				"localTeamWR": "4-10",
+				"visitingTeamPosition": "(3)",
+				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "c4e1b2bd-159f-4201-917f-1f5738e379a1",
@@ -4902,6 +4902,30 @@
 				"visitingTeamWR": "1-13"
 			},
 			{
+				"matchId": "34fa0f4e-be16-4716-b333-99de5eff9f77",
+				"matchNumber": 202,
+				"localTeam": "TEC CEM",
+				"localTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
+				"visitingTeam": "TEC TOLUCA",
+				"visitingTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
+				"date": "17/04/2027 14:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 202 TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO vs TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA",
+				"started": 1,
+				"location": "ARENA BOREGOS CEM",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.5932625000,-99.2291557000",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "9-4",
+				"visitingTeamPosition": "(4)",
+				"visitingTeamWR": "10-3"
+			},
+			{
 				"matchId": "486e654d-98a1-4b5e-81c3-bb19a70c4f88",
 				"matchNumber": 203,
 				"localTeam": "ANÁHUAC NORTE",
@@ -4924,30 +4948,6 @@
 				"localTeamWR": "8-4",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "0-12"
-			},
-			{
-				"matchId": "34fa0f4e-be16-4716-b333-99de5eff9f77",
-				"matchNumber": 202,
-				"localTeam": "TEC CEM",
-				"localTeamId": "bea107fe-6c11-4cc0-918f-6b8c1de567a5",
-				"visitingTeam": "TEC TOLUCA",
-				"visitingTeamId": "3c0f83ea-1cc1-4f99-b3c4-950019d1ecff",
-				"date": "17/04/2027 14:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 202 TECNOLÓGICO DE MONTERREY CAMPUS ESTADO DE MÉXICO vs TECNOLÓGICO DE MONTERREY CAMPUS TOLUCA",
-				"started": 1,
-				"location": "ARENA BOREGOS CEM",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.5932625000,-99.2291557000",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "9-4",
-				"visitingTeamPosition": "(3)",
-				"visitingTeamWR": "10-3"
 			},
 			{
 				"matchId": "a21a9fbc-b791-4aa1-b495-56f35e2a99fc",
@@ -4993,7 +4993,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(12)",
-				"localTeamWR": "4-9",
+				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(1)",
 				"visitingTeamWR": "11-1"
 			}
@@ -5023,7 +5023,7 @@
 				"url": "",
 				"localTeamPosition": "(15)",
 				"localTeamWR": "0-12",
-				"visitingTeamPosition": "(3)",
+				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "10-3"
 			},
 			{
@@ -5093,8 +5093,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=20.7324076000,-103.4541438000",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(4)",
-				"localTeamWR": "9-3",
+				"localTeamPosition": "(3)",
+				"localTeamWR": "10-3",
 				"visitingTeamPosition": "(1)",
 				"visitingTeamWR": "11-1"
 			},
