@@ -94,7 +94,7 @@
 				"url": "",
 				"localTeamPosition": "(18)",
 				"localTeamWR": "1-7",
-				"visitingTeamPosition": "(6)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "7-3"
 			},
 			{
@@ -140,7 +140,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-3",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "5-4"
@@ -167,7 +167,7 @@
 				"localTeamPosition": "(14)",
 				"localTeamWR": "2-7",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "10-0"
+				"visitingTeamWR": "11-0"
 			},
 			{
 				"matchId": "fa75ee1d-0b71-4df3-a5a4-7fb559575ee6",
@@ -188,7 +188,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
+				"localTeamPosition": "(10)",
 				"localTeamWR": "5-4",
 				"visitingTeamPosition": "(17)",
 				"visitingTeamWR": "1-8"
@@ -218,7 +218,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "10-0",
+				"localTeamWR": "11-0",
 				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "2-8"
 			},
@@ -265,8 +265,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(3)",
 				"visitingTeamWR": "9-2"
 			},
@@ -315,8 +315,8 @@
 				"url": "",
 				"localTeamPosition": "(15)",
 				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(10)",
-				"visitingTeamWR": "5-4"
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "5-6"
 			},
 			{
 				"matchId": "d1682992-3b1f-431a-a0c1-ae886cdadb33",
@@ -337,9 +337,9 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "7-3",
-				"visitingTeamPosition": "(5)",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-3"
 			},
 			{
@@ -438,8 +438,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "5-4",
+				"localTeamPosition": "(11)",
+				"localTeamWR": "5-6",
 				"visitingTeamPosition": "(17)",
 				"visitingTeamWR": "1-8"
 			},
@@ -464,8 +464,8 @@
 				"url": "",
 				"localTeamPosition": "(19)",
 				"localTeamWR": "1-9",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "980a193f-6bea-4a76-878b-cad58676c244",
@@ -513,7 +513,7 @@
 				"localTeamPosition": "(18)",
 				"localTeamWR": "1-7",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "10-0"
+				"visitingTeamWR": "11-0"
 			},
 			{
 				"matchId": "59e14cf8-131b-41ac-b321-6901993b19f9",
@@ -558,7 +558,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-3",
 				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "8-3"
@@ -582,9 +582,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
+				"localTeamPosition": "(10)",
 				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(6)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "7-3"
 			}
 		],
@@ -612,8 +612,8 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "10-0",
-				"visitingTeamPosition": "(5)",
+				"localTeamWR": "11-0",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-3"
 			},
 			{
@@ -639,30 +639,6 @@
 				"localTeamWR": "4-6",
 				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "2-8"
-			},
-			{
-				"matchId": "895c2608-88ce-40bf-ac47-7e12984a375a",
-				"matchNumber": 30,
-				"localTeam": "IPN",
-				"localTeamId": "89313927-e83c-46f2-b358-cf4488b9ddde",
-				"visitingTeam": "ANÁHUAC NORTE",
-				"visitingTeamId": "39b2a280-b8cb-4e49-9561-43c5e6fcfa11",
-				"date": "09/10/2026 19:00",
-				"startTime": "09/10/2026 19:00",
-				"endTime": "09/10/2026 21:00",
-				"localTeamPoints": "74",
-				"visitingTeamPoints": "69",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 30 INSTITUTO POLITÉCNICO NACIONAL vs UNIVERSIDAD ANÁHUAC MÉXICO NORTE",
-				"started": 0,
-				"location": "GIMNASIO EL CARILLÓN",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(15)",
-				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(19)",
-				"visitingTeamWR": "1-9"
 			},
 			{
 				"matchId": "c92980d3-8436-4014-9175-23927dda4dbe",
@@ -709,8 +685,32 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(10)",
-				"visitingTeamWR": "5-4"
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "5-6"
+			},
+			{
+				"matchId": "895c2608-88ce-40bf-ac47-7e12984a375a",
+				"matchNumber": 30,
+				"localTeam": "IPN",
+				"localTeamId": "89313927-e83c-46f2-b358-cf4488b9ddde",
+				"visitingTeam": "ANÁHUAC NORTE",
+				"visitingTeamId": "39b2a280-b8cb-4e49-9561-43c5e6fcfa11",
+				"date": "09/10/2026 19:00",
+				"startTime": "09/10/2026 19:00",
+				"endTime": "09/10/2026 21:00",
+				"localTeamPoints": "74",
+				"visitingTeamPoints": "69",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 30 INSTITUTO POLITÉCNICO NACIONAL vs UNIVERSIDAD ANÁHUAC MÉXICO NORTE",
+				"started": 0,
+				"location": "GIMNASIO EL CARILLÓN",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(15)",
+				"localTeamWR": "2-7",
+				"visitingTeamPosition": "(19)",
+				"visitingTeamWR": "1-9"
 			},
 			{
 				"matchId": "ec606fd3-2e25-4740-8c89-f8e47c1a78a8",
@@ -731,7 +731,7 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "7-3",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "6-4"
@@ -757,7 +757,7 @@
 				"url": "",
 				"localTeamPosition": "(4)",
 				"localTeamWR": "8-3",
-				"visitingTeamPosition": "(11)",
+				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "5-4"
 			},
 			{
@@ -880,9 +880,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(6)",
+				"localTeamPosition": "(11)",
+				"localTeamWR": "5-6",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "7-3"
 			},
 			{
@@ -1000,10 +1000,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
+				"localTeamPosition": "(10)",
 				"localTeamWR": "5-4",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "10-0"
+				"visitingTeamWR": "11-0"
 			}
 		],
 		"id": "36f1cecc-dfa9-4d58-8a64-247c85936ccb"
@@ -1030,7 +1030,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "10-0",
+				"localTeamWR": "11-0",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "6-4"
 			},
@@ -1103,8 +1103,8 @@
 				"url": "",
 				"localTeamPosition": "(15)",
 				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "bdb07a79-c7a6-476c-b29f-6c7b9e4e0055",
@@ -1149,7 +1149,7 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "7-3",
 				"visitingTeamPosition": "(3)",
 				"visitingTeamWR": "9-2"
@@ -1175,8 +1175,8 @@
 				"url": "",
 				"localTeamPosition": "(4)",
 				"localTeamWR": "8-3",
-				"visitingTeamPosition": "(10)",
-				"visitingTeamWR": "5-4"
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "5-6"
 			},
 			{
 				"matchId": "c826833b-f4a6-40d7-a387-eaafd18c3808",
@@ -1199,7 +1199,7 @@
 				"url": "",
 				"localTeamPosition": "(12)",
 				"localTeamWR": "4-6",
-				"visitingTeamPosition": "(5)",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-3"
 			}
 		],
@@ -1228,7 +1228,7 @@
 				"url": "",
 				"localTeamPosition": "(19)",
 				"localTeamWR": "1-9",
-				"visitingTeamPosition": "(6)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "7-3"
 			},
 			{
@@ -1250,8 +1250,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(17)",
 				"visitingTeamWR": "1-8"
 			},
@@ -1278,30 +1278,6 @@
 				"localTeamWR": "2-7",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "5-4"
-			},
-			{
-				"matchId": "2c207512-b9e9-417e-8b00-1c6301198d55",
-				"matchNumber": 59,
-				"localTeam": "UPAV TEZIUTLÁN",
-				"localTeamId": "b5d92120-1a4e-4e87-b210-32c95a31a1c5",
-				"visitingTeam": "UVM LOMAS VERDES",
-				"visitingTeamId": "3f8f3f8b-bcc6-45f2-9b52-83eaa9ed1207",
-				"date": "30/10/2026 18:00",
-				"startTime": "30/10/2026 18:00",
-				"endTime": "30/10/2026 20:00",
-				"localTeamPoints": "82",
-				"visitingTeamPoints": "78",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 59 UNIVERSIDAD POPULAR AUTÓNOMA DE VERACRUZ SEDE TEZIUTLÁN vs UNIVERSIDAD DEL VALLE DE MÉXICO CAMPUS LOMAS VERDES",
-				"started": 0,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(18)",
-				"localTeamWR": "1-7",
-				"visitingTeamPosition": "(16)",
-				"visitingTeamWR": "2-8"
 			},
 			{
 				"matchId": "65e1c379-1eec-4878-bd5a-6b4603882d92",
@@ -1346,10 +1322,34 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-3",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "2-7"
+			},
+			{
+				"matchId": "2c207512-b9e9-417e-8b00-1c6301198d55",
+				"matchNumber": 59,
+				"localTeam": "UPAV TEZIUTLÁN",
+				"localTeamId": "b5d92120-1a4e-4e87-b210-32c95a31a1c5",
+				"visitingTeam": "UVM LOMAS VERDES",
+				"visitingTeamId": "3f8f3f8b-bcc6-45f2-9b52-83eaa9ed1207",
+				"date": "30/10/2026 18:00",
+				"startTime": "30/10/2026 18:00",
+				"endTime": "30/10/2026 20:00",
+				"localTeamPoints": "82",
+				"visitingTeamPoints": "78",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 59 UNIVERSIDAD POPULAR AUTÓNOMA DE VERACRUZ SEDE TEZIUTLÁN vs UNIVERSIDAD DEL VALLE DE MÉXICO CAMPUS LOMAS VERDES",
+				"started": 0,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(18)",
+				"localTeamWR": "1-7",
+				"visitingTeamPosition": "(16)",
+				"visitingTeamWR": "2-8"
 			},
 			{
 				"matchId": "bfdbfc1b-452b-491f-80e8-b5ec7216eac4",
@@ -1370,7 +1370,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
+				"localTeamPosition": "(10)",
 				"localTeamWR": "5-4",
 				"visitingTeamPosition": "(12)",
 				"visitingTeamWR": "4-6"
@@ -1400,7 +1400,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "10-0",
+				"localTeamWR": "11-0",
 				"visitingTeamPosition": "(3)",
 				"visitingTeamWR": "9-2"
 			},
@@ -1449,7 +1449,7 @@
 				"url": "",
 				"localTeamPosition": "(16)",
 				"localTeamWR": "2-8",
-				"visitingTeamPosition": "(5)",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-3"
 			},
 			{
@@ -1471,7 +1471,7 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "7-3",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-7"
@@ -1521,7 +1521,7 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(11)",
+				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "5-4"
 			},
 			{
@@ -1545,8 +1545,8 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "f32b5bf3-bb75-4aef-ae20-8c8bc6c06353",
@@ -1569,8 +1569,8 @@
 				"url": "",
 				"localTeamPosition": "(2)",
 				"localTeamWR": "8-1",
-				"visitingTeamPosition": "(10)",
-				"visitingTeamWR": "5-4"
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "5-6"
 			}
 		],
 		"id": "0bce6cdd-5b4e-45b6-8f89-af16f30d60df"
@@ -1620,7 +1620,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
+				"localTeamPosition": "(10)",
 				"localTeamWR": "5-4",
 				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "2-8"
@@ -1671,7 +1671,7 @@
 				"localTeamPosition": "(19)",
 				"localTeamWR": "1-9",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "10-0"
+				"visitingTeamWR": "11-0"
 			},
 			{
 				"matchId": "320eb3b4-7a1e-44e3-b5a8-40ecfda95c6d",
@@ -1692,8 +1692,8 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "5-4",
+				"localTeamPosition": "(11)",
+				"localTeamWR": "5-6",
 				"visitingTeamPosition": "(12)",
 				"visitingTeamWR": "4-6"
 			},
@@ -1716,9 +1716,9 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(6)",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "7-3"
 			},
 			{
@@ -1788,7 +1788,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-3",
 				"visitingTeamPosition": "(18)",
 				"visitingTeamWR": "1-7"
@@ -1866,7 +1866,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "10-0",
+				"localTeamWR": "11-0",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-7"
 			},
@@ -1895,6 +1895,30 @@
 				"visitingTeamWR": "9-2"
 			},
 			{
+				"matchId": "f2764230-1f11-4be9-a6bf-fa119c15eeaf",
+				"matchNumber": 83,
+				"localTeam": "UPAV TEZIUTLÁN",
+				"localTeamId": "b5d92120-1a4e-4e87-b210-32c95a31a1c5",
+				"visitingTeam": "UNIVERSIDAD MARISTA CD. DE MÉXICO",
+				"visitingTeamId": "2970cff2-521b-42d0-a922-0988344224f7",
+				"date": "20/11/2026 19:00",
+				"startTime": "20/11/2026 19:00",
+				"endTime": "20/11/2026 21:00",
+				"localTeamPoints": "0",
+				"visitingTeamPoints": "0",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 83 UNIVERSIDAD POPULAR AUTÓNOMA DE VERACRUZ SEDE TEZIUTLÁN vs UNIVERSIDAD MARISTA CAMPUS CIUDAD DE MÉXICO",
+				"started": 0,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(18)",
+				"localTeamWR": "1-7",
+				"visitingTeamPosition": "(10)",
+				"visitingTeamWR": "5-4"
+			},
+			{
 				"matchId": "5c0f520b-f6c3-4adb-add7-2efc8dc93ac2",
 				"matchNumber": 84,
 				"localTeam": "IES UNIVERSIDAD",
@@ -1919,30 +1943,6 @@
 				"visitingTeamWR": "1-8"
 			},
 			{
-				"matchId": "f2764230-1f11-4be9-a6bf-fa119c15eeaf",
-				"matchNumber": 83,
-				"localTeam": "UPAV TEZIUTLÁN",
-				"localTeamId": "b5d92120-1a4e-4e87-b210-32c95a31a1c5",
-				"visitingTeam": "UNIVERSIDAD MARISTA CD. DE MÉXICO",
-				"visitingTeamId": "2970cff2-521b-42d0-a922-0988344224f7",
-				"date": "20/11/2026 19:00",
-				"startTime": "20/11/2026 19:00",
-				"endTime": "20/11/2026 21:00",
-				"localTeamPoints": "0",
-				"visitingTeamPoints": "0",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 83 UNIVERSIDAD POPULAR AUTÓNOMA DE VERACRUZ SEDE TEZIUTLÁN vs UNIVERSIDAD MARISTA CAMPUS CIUDAD DE MÉXICO",
-				"started": 0,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(18)",
-				"localTeamWR": "1-7",
-				"visitingTeamPosition": "(11)",
-				"visitingTeamWR": "5-4"
-			},
-			{
 				"matchId": "ef2006b4-f4a1-408c-b076-8e65a1338a28",
 				"matchNumber": 85,
 				"localTeam": "UNIVERSIDAD LA SALLE MÉXICO",
@@ -1961,7 +1961,7 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "7-3",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "2-7"
@@ -1987,8 +1987,8 @@
 				"url": "",
 				"localTeamPosition": "(4)",
 				"localTeamWR": "8-3",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "2052371d-9444-4998-983b-883976810c19",
@@ -2011,8 +2011,8 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(10)",
-				"visitingTeamWR": "5-4"
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "5-6"
 			},
 			{
 				"matchId": "5bce4102-942a-4e17-b927-0228a48f835b",
@@ -2062,10 +2062,34 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "5-4",
+				"localTeamPosition": "(11)",
+				"localTeamWR": "5-6",
 				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "2-8"
+			},
+			{
+				"matchId": "528cf7b3-840b-4eb7-8cd6-d76c24dec4ac",
+				"matchNumber": 90,
+				"localTeam": "ESDIE",
+				"localTeamId": "c38e8042-1bfb-4c0d-83f6-43354df5dd26",
+				"visitingTeam": "ANÁHUAC PUEBLA",
+				"visitingTeamId": "6e247cb0-f7eb-467d-bbd1-7cb750502a10",
+				"date": "27/11/2026 16:00",
+				"startTime": "27/11/2026 16:00",
+				"endTime": "27/11/2026 18:00",
+				"localTeamPoints": "65",
+				"visitingTeamPoints": "74",
+				"period": "CUARTO 4",
+				"name": "PARTIDO 90 ESCUELA SUPERIOR DE DESARROLLO E INNOVACIÓN EMPRESARIAL vs UNIVERSIDAD ANÁHUAC CAMPUS PUEBLA",
+				"started": 0,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(1)",
+				"visitingTeamWR": "11-0"
 			},
 			{
 				"matchId": "67ddbf21-6991-4c8d-91a7-e7e88e4ff3c7",
@@ -2090,30 +2114,6 @@
 				"localTeamWR": "1-9",
 				"visitingTeamPosition": "(12)",
 				"visitingTeamWR": "4-6"
-			},
-			{
-				"matchId": "528cf7b3-840b-4eb7-8cd6-d76c24dec4ac",
-				"matchNumber": 90,
-				"localTeam": "ESDIE",
-				"localTeamId": "c38e8042-1bfb-4c0d-83f6-43354df5dd26",
-				"visitingTeam": "ANÁHUAC PUEBLA",
-				"visitingTeamId": "6e247cb0-f7eb-467d-bbd1-7cb750502a10",
-				"date": "27/11/2026 16:00",
-				"startTime": "27/11/2026 16:00",
-				"endTime": "27/11/2026 18:00",
-				"localTeamPoints": "65",
-				"visitingTeamPoints": "74",
-				"period": "CUARTO 4",
-				"name": "PARTIDO 90 ESCUELA SUPERIOR DE DESARROLLO E INNOVACIÓN EMPRESARIAL vs UNIVERSIDAD ANÁHUAC CAMPUS PUEBLA",
-				"started": 0,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "10-0"
 			},
 			{
 				"matchId": "9011e8a3-ee02-4275-bf79-c3e833aaa6e1",
@@ -2160,7 +2160,7 @@
 				"url": "",
 				"localTeamPosition": "(17)",
 				"localTeamWR": "1-8",
-				"visitingTeamPosition": "(6)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "7-3"
 			},
 			{
@@ -2206,9 +2206,9 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
+				"localTeamPosition": "(10)",
 				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(5)",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-3"
 			}
 		],
@@ -2261,7 +2261,7 @@
 				"url": "",
 				"localTeamPosition": "(2)",
 				"localTeamWR": "8-1",
-				"visitingTeamPosition": "(11)",
+				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "5-4"
 			},
 			{
@@ -2272,21 +2272,21 @@
 				"visitingTeam": "ESDIE",
 				"visitingTeamId": "c38e8042-1bfb-4c0d-83f6-43354df5dd26",
 				"date": "01/12/2026 17:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
+				"startTime": "01/12/2026 17:00",
+				"endTime": "01/12/2026 19:00",
+				"localTeamPoints": "65",
+				"visitingTeamPoints": "86",
+				"period": "CUARTO 4",
 				"name": "PARTIDO 99 UNIVERSIDAD AUTÓNOMA DEL ESTADO DE MÉXICO vs ESCUELA SUPERIOR DE DESARROLLO E INNOVACIÓN EMPRESARIAL",
-				"started": 1,
+				"started": 0,
 				"location": "GIMNASIO UNIVERSITARIO LIC. ADOLFO LÓPEZ MATEOS",
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "5-2"
+				"localTeamPosition": "(11)",
+				"localTeamWR": "5-6",
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "cdedf632-e2cd-4c6b-981b-131b07afd35b",
@@ -2296,21 +2296,21 @@
 				"visitingTeam": "ANÁHUAC PUEBLA",
 				"visitingTeamId": "6e247cb0-f7eb-467d-bbd1-7cb750502a10",
 				"date": "02/12/2026 17:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
+				"startTime": "02/12/2026 17:00",
+				"endTime": "02/12/2026 19:00",
+				"localTeamPoints": "64",
+				"visitingTeamPoints": "74",
+				"period": "CUARTO 4",
 				"name": "PARTIDO 54 UNIVERSIDAD AUTÓNOMA DEL ESTADO DE MÉXICO vs UNIVERSIDAD ANÁHUAC CAMPUS PUEBLA",
-				"started": 1,
+				"started": 0,
 				"location": "GIMNASIO UNIVERSITARIO LIC. ADOLFO LÓPEZ MATEOS",
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "5-4",
+				"localTeamPosition": "(11)",
+				"localTeamWR": "5-6",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "10-0"
+				"visitingTeamWR": "11-0"
 			},
 			{
 				"matchId": "0a196e16-ab93-4167-a87e-e181864165df",
@@ -2331,8 +2331,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-7"
 			},
@@ -2355,7 +2355,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-3",
 				"visitingTeamPosition": "(2)",
 				"visitingTeamWR": "8-1"
@@ -2381,7 +2381,7 @@
 				"url": "",
 				"localTeamPosition": "(9)",
 				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(11)",
+				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "5-4"
 			},
 			{
@@ -2433,7 +2433,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "10-0",
+				"localTeamWR": "11-0",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "2-7"
 			},
@@ -2480,7 +2480,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-3",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "6-4"
@@ -2506,8 +2506,8 @@
 				"url": "",
 				"localTeamPosition": "(18)",
 				"localTeamWR": "1-7",
-				"visitingTeamPosition": "(10)",
-				"visitingTeamWR": "5-4"
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "5-6"
 			},
 			{
 				"matchId": "7c22e167-c958-4b03-8717-7c73a68eb731",
@@ -2528,7 +2528,7 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "7-3",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "5-4"
@@ -2578,8 +2578,8 @@
 				"url": "",
 				"localTeamPosition": "(2)",
 				"localTeamWR": "8-1",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			}
 		],
 		"id": "ea2a3615-3361-4400-8217-044350209516"
@@ -2629,8 +2629,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(12)",
 				"visitingTeamWR": "4-6"
 			},
@@ -2659,30 +2659,6 @@
 				"visitingTeamWR": "2-8"
 			},
 			{
-				"matchId": "00336aec-53d2-4dbd-8a8d-475cf0227411",
-				"matchNumber": 110,
-				"localTeam": "UAEMÉX",
-				"localTeamId": "fb4903ff-db4c-4b60-bfd8-0f3d72ac2af9",
-				"visitingTeam": "UAGRO",
-				"visitingTeamId": "db1bb373-e964-4d34-8f52-12f2c3c3b753",
-				"date": "12/02/2027 17:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 110 UNIVERSIDAD AUTÓNOMA DEL ESTADO DE MÉXICO vs UNIVERSIDAD AUTÓNOMA DE GUERRERO",
-				"started": 1,
-				"location": "GIMNASIO UNIVERSITARIO LIC. ADOLFO LÓPEZ MATEOS",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(5)",
-				"visitingTeamWR": "6-3"
-			},
-			{
 				"matchId": "2d114729-b3a3-4515-a629-604fb90d9809",
 				"matchNumber": 111,
 				"localTeam": "UIC",
@@ -2707,6 +2683,30 @@
 				"visitingTeamWR": "2-7"
 			},
 			{
+				"matchId": "00336aec-53d2-4dbd-8a8d-475cf0227411",
+				"matchNumber": 110,
+				"localTeam": "UAEMÉX",
+				"localTeamId": "fb4903ff-db4c-4b60-bfd8-0f3d72ac2af9",
+				"visitingTeam": "UAGRO",
+				"visitingTeamId": "db1bb373-e964-4d34-8f52-12f2c3c3b753",
+				"date": "12/02/2027 17:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 110 UNIVERSIDAD AUTÓNOMA DEL ESTADO DE MÉXICO vs UNIVERSIDAD AUTÓNOMA DE GUERRERO",
+				"started": 1,
+				"location": "GIMNASIO UNIVERSITARIO LIC. ADOLFO LÓPEZ MATEOS",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(11)",
+				"localTeamWR": "5-6",
+				"visitingTeamPosition": "(6)",
+				"visitingTeamWR": "6-3"
+			},
+			{
 				"matchId": "36b060da-feb5-41b2-8ae0-722bdcc3a5fe",
 				"matchNumber": 112,
 				"localTeam": "UNAM",
@@ -2727,8 +2727,32 @@
 				"url": "",
 				"localTeamPosition": "(8)",
 				"localTeamWR": "6-4",
-				"visitingTeamPosition": "(11)",
+				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "5-4"
+			},
+			{
+				"matchId": "c25b4f1a-7c80-41d7-ba14-4a5b34cc68e0",
+				"matchNumber": 114,
+				"localTeam": "UNIVERSIDAD ANÁHUAC MÉXICO SUR",
+				"localTeamId": "dcb54516-af3c-400c-8ef4-ec13b97f515f",
+				"visitingTeam": "ANÁHUAC PUEBLA",
+				"visitingTeamId": "6e247cb0-f7eb-467d-bbd1-7cb750502a10",
+				"date": "12/02/2027 19:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 114 UNIVERSIDAD ANÁHUAC MÉXICO SUR vs UNIVERSIDAD ANÁHUAC CAMPUS PUEBLA",
+				"started": 1,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(17)",
+				"localTeamWR": "1-8",
+				"visitingTeamPosition": "(1)",
+				"visitingTeamWR": "11-0"
 			},
 			{
 				"matchId": "9aaa3400-8a67-403d-959d-6454b395dcb2",
@@ -2753,30 +2777,6 @@
 				"localTeamWR": "2-7",
 				"visitingTeamPosition": "(2)",
 				"visitingTeamWR": "8-1"
-			},
-			{
-				"matchId": "c25b4f1a-7c80-41d7-ba14-4a5b34cc68e0",
-				"matchNumber": 114,
-				"localTeam": "UNIVERSIDAD ANÁHUAC MÉXICO SUR",
-				"localTeamId": "dcb54516-af3c-400c-8ef4-ec13b97f515f",
-				"visitingTeam": "ANÁHUAC PUEBLA",
-				"visitingTeamId": "6e247cb0-f7eb-467d-bbd1-7cb750502a10",
-				"date": "12/02/2027 19:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 114 UNIVERSIDAD ANÁHUAC MÉXICO SUR vs UNIVERSIDAD ANÁHUAC CAMPUS PUEBLA",
-				"started": 1,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(17)",
-				"localTeamWR": "1-8",
-				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "10-0"
 			},
 			{
 				"matchId": "8a7a634d-080a-447d-92ba-091a56405f1f",
@@ -2851,7 +2851,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "10-0",
+				"localTeamWR": "11-0",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "5-4"
 			},
@@ -2924,8 +2924,8 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "31ecdf3d-1072-4dce-a318-665221aa6bbd",
@@ -2972,7 +2972,7 @@
 				"url": "",
 				"localTeamPosition": "(4)",
 				"localTeamWR": "8-3",
-				"visitingTeamPosition": "(6)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "7-3"
 			},
 			{
@@ -2994,7 +2994,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-3",
 				"visitingTeamPosition": "(3)",
 				"visitingTeamWR": "9-2"
@@ -3018,10 +3018,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
+				"localTeamPosition": "(10)",
 				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(10)",
-				"visitingTeamWR": "5-4"
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "5-6"
 			},
 			{
 				"matchId": "4ea1d398-552b-4af9-a3ba-5937a5200f45",
@@ -3097,7 +3097,7 @@
 				"url": "",
 				"localTeamPosition": "(3)",
 				"localTeamWR": "9-2",
-				"visitingTeamPosition": "(11)",
+				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "5-4"
 			},
 			{
@@ -3119,10 +3119,10 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "7-3",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "10-0"
+				"visitingTeamWR": "11-0"
 			},
 			{
 				"matchId": "dea797c5-92e6-4eda-8b0a-34795ea2fb0c",
@@ -3143,8 +3143,8 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "5-2",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
 				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "2-8"
 			},
@@ -3169,32 +3169,8 @@
 				"url": "",
 				"localTeamPosition": "(19)",
 				"localTeamWR": "1-9",
-				"visitingTeamPosition": "(5)",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-3"
-			},
-			{
-				"matchId": "bc8a0adc-f116-45e3-ad66-e256447aa0fb",
-				"matchNumber": 130,
-				"localTeam": "UAEMÉX",
-				"localTeamId": "fb4903ff-db4c-4b60-bfd8-0f3d72ac2af9",
-				"visitingTeam": "UNAM",
-				"visitingTeamId": "6cfd4166-cea9-4f38-b466-263a2d762fe1",
-				"date": "26/02/2027 17:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 130 UNIVERSIDAD AUTÓNOMA DEL ESTADO DE MÉXICO vs UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO",
-				"started": 1,
-				"location": "GIMNASIO UNIVERSITARIO LIC. ADOLFO LÓPEZ MATEOS",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(8)",
-				"visitingTeamWR": "6-4"
 			},
 			{
 				"matchId": "c3fd893d-4bde-4224-89e2-0d6b0cf9b06a",
@@ -3221,28 +3197,28 @@
 				"visitingTeamWR": "1-7"
 			},
 			{
-				"matchId": "fbc4ed4a-b272-45c4-b845-cdadd5137bd0",
-				"matchNumber": 132,
-				"localTeam": "IPN",
-				"localTeamId": "89313927-e83c-46f2-b358-cf4488b9ddde",
-				"visitingTeam": "BUAP",
-				"visitingTeamId": "91776a12-0c6a-4adb-92ca-5908e412816d",
-				"date": "26/02/2027 19:00",
+				"matchId": "bc8a0adc-f116-45e3-ad66-e256447aa0fb",
+				"matchNumber": 130,
+				"localTeam": "UAEMÉX",
+				"localTeamId": "fb4903ff-db4c-4b60-bfd8-0f3d72ac2af9",
+				"visitingTeam": "UNAM",
+				"visitingTeamId": "6cfd4166-cea9-4f38-b466-263a2d762fe1",
+				"date": "26/02/2027 17:00",
 				"startTime": "-",
 				"endTime": "-",
 				"localTeamPoints": "-",
 				"visitingTeamPoints": "-",
 				"period": "-",
-				"name": "PARTIDO 132 INSTITUTO POLITÉCNICO NACIONAL vs BENEMERITA UNIVERSIDAD AUTÓNOMA DE PUEBLA",
+				"name": "PARTIDO 130 UNIVERSIDAD AUTÓNOMA DEL ESTADO DE MÉXICO vs UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO",
 				"started": 1,
-				"location": "GIMNASIO EL CARILLÓN",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
+				"location": "GIMNASIO UNIVERSITARIO LIC. ADOLFO LÓPEZ MATEOS",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(15)",
-				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(14)",
-				"visitingTeamWR": "2-7"
+				"localTeamPosition": "(11)",
+				"localTeamWR": "5-6",
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "6-4"
 			},
 			{
 				"matchId": "953b2e74-335d-4e77-857f-b3ab9528aa35",
@@ -3267,6 +3243,30 @@
 				"localTeamWR": "1-8",
 				"visitingTeamPosition": "(12)",
 				"visitingTeamWR": "4-6"
+			},
+			{
+				"matchId": "fbc4ed4a-b272-45c4-b845-cdadd5137bd0",
+				"matchNumber": 132,
+				"localTeam": "IPN",
+				"localTeamId": "89313927-e83c-46f2-b358-cf4488b9ddde",
+				"visitingTeam": "BUAP",
+				"visitingTeamId": "91776a12-0c6a-4adb-92ca-5908e412816d",
+				"date": "26/02/2027 19:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 132 INSTITUTO POLITÉCNICO NACIONAL vs BENEMERITA UNIVERSIDAD AUTÓNOMA DE PUEBLA",
+				"started": 1,
+				"location": "GIMNASIO EL CARILLÓN",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(15)",
+				"localTeamWR": "2-7",
+				"visitingTeamPosition": "(14)",
+				"visitingTeamWR": "2-7"
 			},
 			{
 				"matchId": "03d07aa7-33e8-48a9-8c2c-a604b99c927b",
@@ -3341,7 +3341,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "10-0",
+				"localTeamWR": "11-0",
 				"visitingTeamPosition": "(4)",
 				"visitingTeamWR": "8-3"
 			},
@@ -3390,8 +3390,8 @@
 				"url": "",
 				"localTeamPosition": "(18)",
 				"localTeamWR": "1-7",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "c695b90f-39a8-47fd-9991-71032705d300",
@@ -3460,7 +3460,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(5)",
+				"localTeamPosition": "(6)",
 				"localTeamWR": "6-3",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-7"
@@ -3484,7 +3484,7 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
+				"localTeamPosition": "(10)",
 				"localTeamWR": "5-4",
 				"visitingTeamPosition": "(19)",
 				"visitingTeamWR": "1-9"
@@ -3510,7 +3510,7 @@
 				"url": "",
 				"localTeamPosition": "(2)",
 				"localTeamWR": "8-1",
-				"visitingTeamPosition": "(6)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "7-3"
 			}
 		],
@@ -3539,8 +3539,8 @@
 				"url": "",
 				"localTeamPosition": "(3)",
 				"localTeamWR": "9-2",
-				"visitingTeamPosition": "(10)",
-				"visitingTeamWR": "5-4"
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "5-6"
 			},
 			{
 				"matchId": "09e329d3-946d-46e8-b0db-22f02a1e661f",
@@ -3561,9 +3561,9 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(5)",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-3"
 			},
 			{
@@ -3611,32 +3611,8 @@
 				"url": "",
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(11)",
+				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "5-4"
-			},
-			{
-				"matchId": "8e14dccf-caf8-4d8a-8ad5-f94865278dcf",
-				"matchNumber": 149,
-				"localTeam": "UNIVERSIDAD ANÁHUAC MÉXICO SUR",
-				"localTeamId": "dcb54516-af3c-400c-8ef4-ec13b97f515f",
-				"visitingTeam": "UVM LOMAS VERDES",
-				"visitingTeamId": "3f8f3f8b-bcc6-45f2-9b52-83eaa9ed1207",
-				"date": "12/03/2027 19:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 149 UNIVERSIDAD ANÁHUAC MÉXICO SUR vs UNIVERSIDAD DEL VALLE DE MÉXICO CAMPUS LOMAS VERDES",
-				"started": 1,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(17)",
-				"localTeamWR": "1-8",
-				"visitingTeamPosition": "(16)",
-				"visitingTeamWR": "2-8"
 			},
 			{
 				"matchId": "7b74a34c-dae0-4719-bcad-7240b3a1c959",
@@ -3661,6 +3637,30 @@
 				"localTeamWR": "2-7",
 				"visitingTeamPosition": "(18)",
 				"visitingTeamWR": "1-7"
+			},
+			{
+				"matchId": "8e14dccf-caf8-4d8a-8ad5-f94865278dcf",
+				"matchNumber": 149,
+				"localTeam": "UNIVERSIDAD ANÁHUAC MÉXICO SUR",
+				"localTeamId": "dcb54516-af3c-400c-8ef4-ec13b97f515f",
+				"visitingTeam": "UVM LOMAS VERDES",
+				"visitingTeamId": "3f8f3f8b-bcc6-45f2-9b52-83eaa9ed1207",
+				"date": "12/03/2027 19:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 149 UNIVERSIDAD ANÁHUAC MÉXICO SUR vs UNIVERSIDAD DEL VALLE DE MÉXICO CAMPUS LOMAS VERDES",
+				"started": 1,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(17)",
+				"localTeamWR": "1-8",
+				"visitingTeamPosition": "(16)",
+				"visitingTeamWR": "2-8"
 			},
 			{
 				"matchId": "e47018a8-7d63-49b0-8ba9-dfe29928494c",
@@ -3705,7 +3705,7 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "7-3",
 				"visitingTeamPosition": "(12)",
 				"visitingTeamWR": "4-6"
@@ -3830,34 +3830,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.2781070168,-99.6569049132",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(10)",
-				"localTeamWR": "5-4",
+				"localTeamPosition": "(11)",
+				"localTeamWR": "5-6",
 				"visitingTeamPosition": "(19)",
 				"visitingTeamWR": "1-9"
-			},
-			{
-				"matchId": "18b29d28-d54b-44ee-890c-2c2f7e3f2cf3",
-				"matchNumber": 157,
-				"localTeam": "UAGRO",
-				"localTeamId": "db1bb373-e964-4d34-8f52-12f2c3c3b753",
-				"visitingTeam": "IPN",
-				"visitingTeamId": "89313927-e83c-46f2-b358-cf4488b9ddde",
-				"date": "19/03/2027 18:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 157 UNIVERSIDAD AUTÓNOMA DE GUERRERO vs INSTITUTO POLITÉCNICO NACIONAL",
-				"started": 1,
-				"location": "GIMNASIO SAUL JIMENEZ SILVERIO",
-				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(5)",
-				"localTeamWR": "6-3",
-				"visitingTeamPosition": "(15)",
-				"visitingTeamWR": "2-7"
 			},
 			{
 				"matchId": "a26279ff-292b-4ff3-a3c2-b1da0e06bf52",
@@ -3882,6 +3858,30 @@
 				"localTeamWR": "1-7",
 				"visitingTeamPosition": "(17)",
 				"visitingTeamWR": "1-8"
+			},
+			{
+				"matchId": "18b29d28-d54b-44ee-890c-2c2f7e3f2cf3",
+				"matchNumber": 157,
+				"localTeam": "UAGRO",
+				"localTeamId": "db1bb373-e964-4d34-8f52-12f2c3c3b753",
+				"visitingTeam": "IPN",
+				"visitingTeamId": "89313927-e83c-46f2-b358-cf4488b9ddde",
+				"date": "19/03/2027 18:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 157 UNIVERSIDAD AUTÓNOMA DE GUERRERO vs INSTITUTO POLITÉCNICO NACIONAL",
+				"started": 1,
+				"location": "GIMNASIO SAUL JIMENEZ SILVERIO",
+				"locationUrl": "http://maps.google.com/maps?daddr=17.5567282157,-99.5056307316",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(6)",
+				"localTeamWR": "6-3",
+				"visitingTeamPosition": "(15)",
+				"visitingTeamWR": "2-7"
 			},
 			{
 				"matchId": "91b8e983-ab39-4688-8db6-2782d612d351",
@@ -3928,7 +3928,7 @@
 				"url": "",
 				"localTeamPosition": "(14)",
 				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(6)",
+				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "7-3"
 			},
 			{
@@ -3950,10 +3950,10 @@
 				"locationUrl": "http://maps.google.com/maps?daddr=19.4336442828,-99.0974432130",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(11)",
+				"localTeamPosition": "(10)",
 				"localTeamWR": "5-4",
-				"visitingTeamPosition": "(7)",
-				"visitingTeamWR": "5-2"
+				"visitingTeamPosition": "(5)",
+				"visitingTeamWR": "6-2"
 			},
 			{
 				"matchId": "c4ded9da-d3de-41e3-b45f-468cb7305f01",
@@ -3977,7 +3977,7 @@
 				"localTeamPosition": "(2)",
 				"localTeamWR": "8-1",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "10-0"
+				"visitingTeamWR": "11-0"
 			}
 		],
 		"id": "1b5b7095-a2aa-4cb0-ac10-88585335bf5e"
@@ -4004,9 +4004,33 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "10-0",
+				"localTeamWR": "11-0",
 				"visitingTeamPosition": "(12)",
 				"visitingTeamWR": "4-6"
+			},
+			{
+				"matchId": "8f3fd357-db06-4951-832b-dbfb8a8c2366",
+				"matchNumber": 164,
+				"localTeam": "ESDIE",
+				"localTeamId": "c38e8042-1bfb-4c0d-83f6-43354df5dd26",
+				"visitingTeam": "UNAM",
+				"visitingTeamId": "6cfd4166-cea9-4f38-b466-263a2d762fe1",
+				"date": "02/04/2027 14:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 164 ESCUELA SUPERIOR DE DESARROLLO E INNOVACIÓN EMPRESARIAL vs UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO",
+				"started": 1,
+				"location": "-",
+				"locationUrl": "-",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(5)",
+				"localTeamWR": "6-2",
+				"visitingTeamPosition": "(8)",
+				"visitingTeamWR": "6-4"
 			},
 			{
 				"matchId": "b1d62485-cd9b-4359-b725-fe106cfbe0af",
@@ -4033,30 +4057,6 @@
 				"visitingTeamWR": "9-2"
 			},
 			{
-				"matchId": "8f3fd357-db06-4951-832b-dbfb8a8c2366",
-				"matchNumber": 164,
-				"localTeam": "ESDIE",
-				"localTeamId": "c38e8042-1bfb-4c0d-83f6-43354df5dd26",
-				"visitingTeam": "UNAM",
-				"visitingTeamId": "6cfd4166-cea9-4f38-b466-263a2d762fe1",
-				"date": "02/04/2027 14:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 164 ESCUELA SUPERIOR DE DESARROLLO E INNOVACIÓN EMPRESARIAL vs UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO",
-				"started": 1,
-				"location": "-",
-				"locationUrl": "-",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(7)",
-				"localTeamWR": "5-2",
-				"visitingTeamPosition": "(8)",
-				"visitingTeamWR": "6-4"
-			},
-			{
 				"matchId": "8292d918-f946-42b5-b83c-a8c993329781",
 				"matchNumber": 166,
 				"localTeam": "UIC",
@@ -4076,6 +4076,30 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(13)",
+				"localTeamWR": "2-7",
+				"visitingTeamPosition": "(11)",
+				"visitingTeamWR": "5-6"
+			},
+			{
+				"matchId": "3ea84225-33f4-4345-9dde-7b4b1bbb0393",
+				"matchNumber": 167,
+				"localTeam": "IPN",
+				"localTeamId": "89313927-e83c-46f2-b358-cf4488b9ddde",
+				"visitingTeam": "UNIVERSIDAD MARISTA CD. DE MÉXICO",
+				"visitingTeamId": "2970cff2-521b-42d0-a922-0988344224f7",
+				"date": "02/04/2027 19:00",
+				"startTime": "-",
+				"endTime": "-",
+				"localTeamPoints": "-",
+				"visitingTeamPoints": "-",
+				"period": "-",
+				"name": "PARTIDO 167 INSTITUTO POLITÉCNICO NACIONAL vs UNIVERSIDAD MARISTA CAMPUS CIUDAD DE MÉXICO",
+				"started": 1,
+				"location": "GIMNASIO EL CARILLÓN",
+				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
+				"live": 0,
+				"url": "",
+				"localTeamPosition": "(15)",
 				"localTeamWR": "2-7",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "5-4"
@@ -4101,32 +4125,8 @@
 				"url": "",
 				"localTeamPosition": "(17)",
 				"localTeamWR": "1-8",
-				"visitingTeamPosition": "(5)",
+				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "6-3"
-			},
-			{
-				"matchId": "3ea84225-33f4-4345-9dde-7b4b1bbb0393",
-				"matchNumber": 167,
-				"localTeam": "IPN",
-				"localTeamId": "89313927-e83c-46f2-b358-cf4488b9ddde",
-				"visitingTeam": "UNIVERSIDAD MARISTA CD. DE MÉXICO",
-				"visitingTeamId": "2970cff2-521b-42d0-a922-0988344224f7",
-				"date": "02/04/2027 19:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
-				"name": "PARTIDO 167 INSTITUTO POLITÉCNICO NACIONAL vs UNIVERSIDAD MARISTA CAMPUS CIUDAD DE MÉXICO",
-				"started": 1,
-				"location": "GIMNASIO EL CARILLÓN",
-				"locationUrl": "http://maps.google.com/maps?daddr=19.4542322665,-99.1685060280",
-				"live": 0,
-				"url": "",
-				"localTeamPosition": "(15)",
-				"localTeamWR": "2-7",
-				"visitingTeamPosition": "(11)",
-				"visitingTeamWR": "5-4"
 			},
 			{
 				"matchId": "14e34a2e-11b4-4b73-ab49-2a02ff89dc97",
@@ -4147,7 +4147,7 @@
 				"locationUrl": "-",
 				"live": 0,
 				"url": "",
-				"localTeamPosition": "(6)",
+				"localTeamPosition": "(7)",
 				"localTeamWR": "7-3",
 				"visitingTeamPosition": "(16)",
 				"visitingTeamWR": "2-8"
