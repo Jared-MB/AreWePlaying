@@ -4,7 +4,7 @@
 		"division": "I",
 		"category": "Femenil",
 		"finished": false,
-		"updated_at": "2026-12-03T06:19:54.503823+00:00",
+		"updated_at": "2026-12-04T14:21:50.550126+00:00",
 		"season": "2026-2027"
 	},
 	{
@@ -12,7 +12,7 @@
 		"division": "I",
 		"category": "Varonil",
 		"finished": false,
-		"updated_at": "2026-12-03T06:19:55.507725+00:00",
+		"updated_at": "2026-12-04T14:21:51.774324+00:00",
 		"season": "2026-2027"
 	},
 	{
@@ -21,7 +21,7 @@
 		"category": "Femenil",
 		"conference": "Centro",
 		"finished": false,
-		"updated_at": "2026-12-03T06:19:56.501943+00:00",
+		"updated_at": "2026-12-04T14:21:53.011108+00:00",
 		"season": "2026-2027"
 	},
 	{
@@ -30,7 +30,7 @@
 		"category": "Varonil",
 		"conference": "Centro",
 		"finished": false,
-		"updated_at": "2026-12-03T06:19:57.642887+00:00",
+		"updated_at": "2026-12-04T14:21:54.290659+00:00",
 		"season": "2026-2027"
 	}
 ]
