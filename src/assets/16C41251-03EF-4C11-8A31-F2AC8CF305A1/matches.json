@@ -47,7 +47,7 @@
 				"localTeamPosition": "(11)",
 				"localTeamWR": "4-9",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "a6fa638e-8dd9-44cf-8427-69863a7ccdc1",
@@ -71,7 +71,7 @@
 				"localTeamPosition": "(9)",
 				"localTeamWR": "7-7",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "608c2e2f-9663-4c0e-8cdc-7d8772cb8e7e",
@@ -167,7 +167,7 @@
 				"localTeamPosition": "(9)",
 				"localTeamWR": "7-7",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "59ce55e9-1b92-4b59-9a1c-30748c6baf67",
@@ -191,7 +191,7 @@
 				"localTeamPosition": "(11)",
 				"localTeamWR": "4-9",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "71110efd-107c-4f2f-8e3a-c5effa1f390d",
@@ -559,7 +559,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-13"
 			},
@@ -679,7 +679,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(14)",
 				"visitingTeamWR": "1-13"
 			}
@@ -708,7 +708,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "8-5"
 			},
@@ -732,7 +732,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(5)",
 				"visitingTeamWR": "10-4"
 			},
@@ -900,7 +900,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(7)",
 				"visitingTeamWR": "8-5"
 			},
@@ -948,7 +948,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(5)",
 				"visitingTeamWR": "10-4"
 			}
@@ -1075,7 +1075,7 @@
 				"localTeamPosition": "(8)",
 				"localTeamWR": "7-6",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "1f090bdb-e1fb-42c6-bf62-6111b2bcda9e",
@@ -1222,7 +1222,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "0-13"
 			},
@@ -1270,7 +1270,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(3)",
 				"visitingTeamWR": "11-3"
 			},
@@ -1366,7 +1366,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(15)",
 				"visitingTeamWR": "0-13"
 			},
@@ -1515,7 +1515,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(3)",
 				"visitingTeamWR": "11-3"
 			},
@@ -1786,7 +1786,7 @@
 				"localTeamPosition": "(6)",
 				"localTeamWR": "9-5",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "0b63c4a7-95ea-49b9-841c-3287d5035627",
@@ -1810,7 +1810,7 @@
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-11",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "7054bfce-12c2-4124-b881-7f3c5ecc05f1",
@@ -1906,7 +1906,7 @@
 				"localTeamPosition": "(13)",
 				"localTeamWR": "2-11",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "c7d8c55f-d1d1-468e-8c75-be57d7d2af66",
@@ -1930,7 +1930,7 @@
 				"localTeamPosition": "(6)",
 				"localTeamWR": "9-5",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "27a21910-5e57-4590-af2a-7630b4b87ad0",
@@ -1983,7 +1983,7 @@
 				"localTeamPosition": "(10)",
 				"localTeamWR": "6-8",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "c9b183f6-9b1d-43cc-b05e-ca6db2d54042",
@@ -2079,7 +2079,7 @@
 				"localTeamPosition": "(2)",
 				"localTeamWR": "11-3",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "b405bc10-1cce-4106-9f87-26c1fde49e06",
@@ -2127,7 +2127,7 @@
 				"localTeamPosition": "(10)",
 				"localTeamWR": "6-8",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "1eb17e5d-9577-418e-b865-54f0babce1aa",
@@ -2151,7 +2151,7 @@
 				"localTeamPosition": "(2)",
 				"localTeamWR": "11-3",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "27d18e80-bcd1-4e31-a258-eda61c673613",
@@ -2274,7 +2274,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(12)",
 				"visitingTeamWR": "4-10"
 			},
@@ -2346,7 +2346,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(12)",
 				"visitingTeamWR": "4-10"
 			},
@@ -2531,21 +2531,21 @@
 				"visitingTeam": "TEC GUADALAJARA",
 				"visitingTeamId": "b0f81ef1-5e11-4d0d-905c-c5e8438f81c2",
 				"date": "05/12/2026 13:00",
-				"startTime": "-",
-				"endTime": "-",
-				"localTeamPoints": "-",
-				"visitingTeamPoints": "-",
-				"period": "-",
+				"startTime": "05/12/2026 13:06",
+				"endTime": "05/12/2026 14:59",
+				"localTeamPoints": "63",
+				"visitingTeamPoints": "58",
+				"period": "CUARTO 4",
 				"name": "PARTIDO 105 CENTRO DE ENSEÑANZA TÉCNICA Y SUPERIOR TIJUANA vs TECNOLÓGICO DE MONTERREY CAMPUS GUADALAJARA",
-				"started": 1,
+				"started": 0,
 				"location": "GIMNASIO \"RODRIGO VALLE HERNÁNDEZ\" TIJUANA",
 				"locationUrl": "http://maps.google.com/maps?daddr=32.5069020000,-116.9250600000",
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			}
 		],
 		"id": "9c1866e5-6aea-4d11-a20b-6d2f0d3b5ead"
@@ -2572,7 +2572,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(11)",
 				"visitingTeamWR": "4-9"
 			},
@@ -2620,7 +2620,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "7-7"
 			},
@@ -2716,7 +2716,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(9)",
 				"visitingTeamWR": "7-7"
 			},
@@ -3208,7 +3208,7 @@
 				"localTeamPosition": "(14)",
 				"localTeamWR": "1-13",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "17e2f2be-3448-4131-90b7-588d14c9c9b1",
@@ -3331,7 +3331,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(11)",
 				"visitingTeamWR": "4-9"
 			},
@@ -3357,7 +3357,7 @@
 				"localTeamPosition": "(8)",
 				"localTeamWR": "7-6",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			}
 		],
 		"id": "41f38bdb-e3fb-4a06-8cb6-dec954039a70"
@@ -3410,7 +3410,7 @@
 				"localTeamPosition": "(7)",
 				"localTeamWR": "8-5",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "be9bb897-916b-414e-8271-a7a7f1665101",
@@ -3458,7 +3458,7 @@
 				"localTeamPosition": "(5)",
 				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "7174a749-ea60-4b63-b8e8-025c48055035",
@@ -3506,7 +3506,7 @@
 				"localTeamPosition": "(5)",
 				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "7a87a1d1-09e0-4a7b-a55f-f6a680d22029",
@@ -3554,7 +3554,7 @@
 				"localTeamPosition": "(7)",
 				"localTeamWR": "8-5",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "bce23992-adb2-43a2-9aa6-4905056b200e",
@@ -3653,7 +3653,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "7-6"
 			},
@@ -3701,7 +3701,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(8)",
 				"visitingTeamWR": "7-6"
 			},
@@ -4020,7 +4020,7 @@
 				"localTeamPosition": "(3)",
 				"localTeamWR": "11-3",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "bbdd1d75-8e4f-4901-8ecf-6d16d2ce257e",
@@ -4044,7 +4044,7 @@
 				"localTeamPosition": "(15)",
 				"localTeamWR": "0-13",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "5d494cca-9211-4297-98db-3d3a963ebd59",
@@ -4140,7 +4140,7 @@
 				"localTeamPosition": "(15)",
 				"localTeamWR": "0-13",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "95276f45-28ae-4d77-a270-a77e1770b732",
@@ -4164,7 +4164,7 @@
 				"localTeamPosition": "(3)",
 				"localTeamWR": "11-3",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "8ee7cf13-a101-4ad4-a609-5582914cbcc3",
@@ -4215,7 +4215,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "9-5"
 			},
@@ -4263,7 +4263,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-11"
 			},
@@ -4359,7 +4359,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(13)",
 				"visitingTeamWR": "2-11"
 			},
@@ -4479,7 +4479,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(6)",
 				"visitingTeamWR": "9-5"
 			}
@@ -4508,7 +4508,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(2)",
 				"visitingTeamWR": "11-3"
 			},
@@ -4532,7 +4532,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "6-8"
 			},
@@ -4652,7 +4652,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(10)",
 				"visitingTeamWR": "6-8"
 			},
@@ -4700,7 +4700,7 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(1)",
-				"localTeamWR": "11-1",
+				"localTeamWR": "12-1",
 				"visitingTeamPosition": "(2)",
 				"visitingTeamWR": "11-3"
 			},
@@ -4851,7 +4851,7 @@
 				"localTeamPosition": "(12)",
 				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(4)",
-				"visitingTeamWR": "10-3"
+				"visitingTeamWR": "10-4"
 			},
 			{
 				"matchId": "c4e1b2bd-159f-4201-917f-1f5738e379a1",
@@ -4995,7 +4995,7 @@
 				"localTeamPosition": "(12)",
 				"localTeamWR": "4-10",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			}
 		],
 		"id": "7cbdc429-ed6e-44f9-838d-fa2f85bf71e6"
@@ -5072,7 +5072,7 @@
 				"localTeamPosition": "(14)",
 				"localTeamWR": "1-13",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "0ea34e8b-7e9c-4624-b6df-7e6e5765e96d",
@@ -5094,9 +5094,9 @@
 				"live": 0,
 				"url": "",
 				"localTeamPosition": "(4)",
-				"localTeamWR": "10-3",
+				"localTeamWR": "10-4",
 				"visitingTeamPosition": "(1)",
-				"visitingTeamWR": "11-1"
+				"visitingTeamWR": "12-1"
 			},
 			{
 				"matchId": "92f0f692-e23d-43bd-9ec7-d677b3f558f9",
